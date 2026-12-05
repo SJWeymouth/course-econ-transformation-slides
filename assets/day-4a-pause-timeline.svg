@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="634" viewBox="0 0 1600 634" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Pressure on the EU to pause the AI Act and the EU's response, February 2025 to July 2026</title>
+<desc id="desc">A timeline with pressure on the EU on the left and the Commission and EU governments on the right. February 2025: U.S. Vice President Vance warns Europe against excessive regulation. June 2025: Sweden's prime minister asks for a pause. July 2025, highlighted: more than 40 European CEOs ask for a two-year pause, and the Commission answers that there is no stop the clock. September 2025: Mario Draghi asks to pause the high-risk rules. November 2025, highlighted: the Commission proposes a delay. June 2026: EU governments give final approval. July 2026: the delay enters into force.</desc>
+<rect width="1600" height="634" fill="#ffffff"/>
+<text x="688" y="44" font-size="27" font-weight="700" fill="#1f4e79" text-anchor="end" letter-spacing="1.5">PRESSURE ON THE EU</text>
+<text x="912" y="44" font-size="27" font-weight="700" fill="#8a7a5c" text-anchor="start" letter-spacing="1.5">THE COMMISSION AND EU GOVERNMENTS</text>
+<line x1="800" y1="74" x2="800" y2="628" stroke="#cdd9e6" stroke-width="4"/>
+<rect x="726" y="85.9" width="148" height="44" rx="22" fill="#041e42"/>
+<text x="800" y="116.9" font-size="25" font-weight="700" fill="#ffffff" text-anchor="middle">Feb. 2025</text>
+<line x1="724" y1="109.9" x2="702" y2="109.9" stroke="#cdd9e6" stroke-width="3"/>
+<text x="688" y="119.9" font-size="28" font-weight="400" fill="#041e42" text-anchor="end">U.S. Vice President Vance warns</text>
+<text x="688" y="155.8" font-size="28" font-weight="400" fill="#041e42" text-anchor="end">Europe against “excessive regulation”</text>
+<rect x="726" y="187.6" width="148" height="44" rx="22" fill="#041e42"/>
+<text x="800" y="218.6" font-size="25" font-weight="700" fill="#ffffff" text-anchor="middle">June 2025</text>
+<line x1="724" y1="211.6" x2="702" y2="211.6" stroke="#cdd9e6" stroke-width="3"/>
+<text x="688" y="221.6" font-size="28" font-weight="400" fill="#041e42" text-anchor="end">Sweden’s prime minister asks for a pause</text>
+<rect x="726" y="253.4" width="148" height="44" rx="22" fill="#8a7a5c"/>
+<text x="800" y="284.4" font-size="25" font-weight="700" fill="#ffffff" text-anchor="middle">July 2025</text>
+<line x1="724" y1="277.4" x2="702" y2="277.4" stroke="#cdd9e6" stroke-width="3"/>
+<text x="688" y="287.4" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="end">More than 40 European CEOs</text>
+<text x="688" y="323.3" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="end">ask for a two-year pause</text>
+<line x1="876" y1="277.4" x2="898" y2="277.4" stroke="#cdd9e6" stroke-width="3"/>
+<text x="912" y="287.4" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="start">Commission says “there is no stop the clock”</text>
+<rect x="726" y="355.1" width="148" height="44" rx="22" fill="#041e42"/>
+<text x="800" y="386.1" font-size="25" font-weight="700" fill="#ffffff" text-anchor="middle">Sept. 2025</text>
+<line x1="724" y1="379.1" x2="702" y2="379.1" stroke="#cdd9e6" stroke-width="3"/>
+<text x="688" y="389.1" font-size="28" font-weight="400" fill="#041e42" text-anchor="end">Mario Draghi asks to pause the high-risk rules</text>
+<rect x="726" y="421.0" width="148" height="44" rx="22" fill="#8a7a5c"/>
+<text x="800" y="452.0" font-size="25" font-weight="700" fill="#ffffff" text-anchor="middle">Nov. 2025</text>
+<line x1="876" y1="445.0" x2="898" y2="445.0" stroke="#cdd9e6" stroke-width="3"/>
+<text x="912" y="455.0" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="start">Commission proposes a delay</text>
+<rect x="726" y="486.8" width="148" height="44" rx="22" fill="#041e42"/>
+<text x="800" y="517.8" font-size="25" font-weight="700" fill="#ffffff" text-anchor="middle">June 2026</text>
+<line x1="876" y1="510.8" x2="898" y2="510.8" stroke="#cdd9e6" stroke-width="3"/>
+<text x="912" y="520.8" font-size="28" font-weight="400" fill="#041e42" text-anchor="start">EU governments give final approval</text>
+<rect x="726" y="552.6" width="148" height="44" rx="22" fill="#041e42"/>
+<text x="800" y="583.6" font-size="25" font-weight="700" fill="#ffffff" text-anchor="middle">July 2026</text>
+<line x1="876" y1="576.6" x2="898" y2="576.6" stroke="#cdd9e6" stroke-width="3"/>
+<text x="912" y="586.6" font-size="28" font-weight="400" fill="#041e42" text-anchor="start">The delay enters into force</text>
+</svg>

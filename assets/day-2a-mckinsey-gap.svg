@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="446" viewBox="0 0 1500 446" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Individual and company gains from AI, McKinsey State of AI 2026</title>
+<desc id="desc">A bar chart in percent. Users who say AI improved their own productivity: 80. Respondents reporting any effect on company profit: 37. High performers, with 5 percent or more of profit from AI: 6, highlighted.</desc>
+<rect width="1500" height="446" fill="#ffffff"/>
+<text x="0" y="40" font-size="28" font-weight="600" letter-spacing="1.2" fill="#1f4e79">PERCENT OF RESPONDENTS, 2026</text>
+<text x="0" y="100" font-size="32" font-weight="700" fill="#041e42" text-anchor="start">Users who say AI improved their own productivity</text>
+<rect x="0" y="114" width="1104.0" height="50" fill="#041e42"/>
+<text x="1120.0" y="153.0" font-size="34" font-weight="700" fill="#041e42" text-anchor="start">80</text>
+<text x="0" y="232" font-size="32" font-weight="700" fill="#041e42" text-anchor="start">Respondents reporting any effect on company profit (EBIT)</text>
+<rect x="0" y="246" width="510.6" height="50" fill="#041e42"/>
+<text x="526.6" y="285.0" font-size="34" font-weight="700" fill="#041e42" text-anchor="start">37</text>
+<text x="0" y="364" font-size="32" font-weight="700" fill="#8a7a5c" text-anchor="start">“High performers”: 5% or more of profit from AI</text>
+<rect x="0" y="378" width="82.8" height="50" fill="#8a7a5c"/>
+<text x="98.8" y="417.0" font-size="34" font-weight="700" fill="#8a7a5c" text-anchor="start">6</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="350" viewBox="0 0 1500 350" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">The evidence chain from AI capability to employment, and which studies observe each link</title>
+<desc id="desc">Six boxes joined by arrows: capability, exposure, adoption, changes in work, hiring, and employment and wages. Beneath them: AI benchmarks under capability; the ILO 2025 index and Frey and Osborne 2013 under exposure; EIG job postings and the Cleveland Fed job-finding study under hiring; Canaries payroll data and the Yale Budget Lab under employment and wages. A highlighted bracket under adoption and changes in work reads: missing links, which firms use AI, and for what.</desc>
+<rect width="1500" height="350" fill="#ffffff"/>
+<rect x="30" y="30" width="200" height="130" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="130.0" y="104.8" font-size="28" font-weight="700" fill="#041e42" text-anchor="middle">Capability</text>
+<line x1="236.0" y1="95.0" x2="256.0" y2="95.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="272.0,95.0 256.0,106.2 256.0,83.8" fill="#5b6672"/>
+<text x="130.0" y="240" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">AI benchmarks</text>
+<rect x="278" y="30" width="200" height="130" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="378.0" y="104.8" font-size="28" font-weight="700" fill="#041e42" text-anchor="middle">Exposure</text>
+<line x1="484.0" y1="95.0" x2="504.0" y2="95.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="520.0,95.0 504.0,106.2 504.0,83.8" fill="#5b6672"/>
+<text x="378.0" y="240" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">ILO 2025</text>
+<text x="378.0" y="276" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">Frey and</text>
+<text x="378.0" y="312" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">Osborne 2013</text>
+<rect x="526" y="30" width="200" height="130" fill="#ffffff" stroke="#8a7a5c" stroke-width="4"/>
+<text x="626.0" y="104.8" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="middle">Adoption</text>
+<line x1="732.0" y1="95.0" x2="752.0" y2="95.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="768.0,95.0 752.0,106.2 752.0,83.8" fill="#5b6672"/>
+<rect x="774" y="30" width="200" height="130" fill="#ffffff" stroke="#8a7a5c" stroke-width="4"/>
+<text x="874.0" y="87.3" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="middle">Changes</text>
+<text x="874.0" y="122.3" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="middle">in work</text>
+<line x1="980.0" y1="95.0" x2="1000.0" y2="95.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="1016.0,95.0 1000.0,106.2 1000.0,83.8" fill="#5b6672"/>
+<rect x="1022" y="30" width="200" height="130" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="1122.0" y="104.8" font-size="28" font-weight="700" fill="#041e42" text-anchor="middle">Hiring</text>
+<line x1="1228.0" y1="95.0" x2="1248.0" y2="95.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="1264.0,95.0 1248.0,106.2 1248.0,83.8" fill="#5b6672"/>
+<text x="1122.0" y="240" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">EIG job</text>
+<text x="1122.0" y="276" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">postings</text>
+<text x="1122.0" y="312" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">Cleveland Fed</text>
+<rect x="1270" y="30" width="200" height="130" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="1370.0" y="87.3" font-size="28" font-weight="700" fill="#041e42" text-anchor="middle">Employment</text>
+<text x="1370.0" y="122.3" font-size="28" font-weight="700" fill="#041e42" text-anchor="middle">and wages</text>
+<text x="1370.0" y="240" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">Canaries</text>
+<text x="1370.0" y="276" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">Yale</text>
+<text x="1370.0" y="312" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">Budget Lab</text>
+<path d="M526 186 L526 200 L974 200 L974 186" fill="none" stroke="#8a7a5c" stroke-width="4"/>
+<text x="750.0" y="240" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="middle">Missing links:</text>
+<text x="750.0" y="276" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="middle">which firms use AI,</text>
+<text x="750.0" y="312" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="middle">and for what</text>
+</svg>

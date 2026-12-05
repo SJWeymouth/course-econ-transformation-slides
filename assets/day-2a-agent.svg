@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="520" viewBox="0 0 1500 520" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Reimbursing a travel expense today and with an AI agent</title>
+<desc id="desc">Two rows. Today: the employee uploads the receipt, enters the details, chooses a category, a manager approves, and finance pays. With an agent, highlighted: the employee says reimburse my New York trip; the agent finds the receipts, applies the policy, and prepares the payment; a person approves only unusual cases.</desc>
+<rect width="1500" height="520" fill="#ffffff"/>
+<text x="0" y="40" font-size="28" font-weight="700" fill="#041e42" text-anchor="start" letter-spacing="1.5">TODAY: THE EMPLOYEE CLICKS THROUGH EACH STEP</text>
+<rect x="0" y="64" width="262" height="110" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="131.0" y="110.8" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">Upload</text>
+<text x="131.0" y="148.2" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">receipt</text>
+<line x1="266.0" y1="119.0" x2="289.0" y2="119.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="305.0,119.0 289.0,130.2 289.0,107.8" fill="#5b6672"/>
+<rect x="309" y="64" width="262" height="110" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="440.0" y="110.8" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">Enter</text>
+<text x="440.0" y="148.2" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">details</text>
+<line x1="575.0" y1="119.0" x2="598.0" y2="119.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="614.0,119.0 598.0,130.2 598.0,107.8" fill="#5b6672"/>
+<rect x="618" y="64" width="262" height="110" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="749.0" y="110.8" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">Choose</text>
+<text x="749.0" y="148.2" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">category</text>
+<line x1="884.0" y1="119.0" x2="907.0" y2="119.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="923.0,119.0 907.0,130.2 907.0,107.8" fill="#5b6672"/>
+<rect x="927" y="64" width="262" height="110" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="1058.0" y="110.8" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">Manager</text>
+<text x="1058.0" y="148.2" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">approves</text>
+<line x1="1193.0" y1="119.0" x2="1216.0" y2="119.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="1232.0,119.0 1216.0,130.2 1216.0,107.8" fill="#5b6672"/>
+<rect x="1236" y="64" width="262" height="110" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="1367.0" y="110.8" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">Finance</text>
+<text x="1367.0" y="148.2" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">pays</text>
+<text x="0" y="270" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="start" letter-spacing="1.5">WITH AN AGENT: THE EMPLOYEE STATES THE GOAL</text>
+<rect x="0" y="300" width="360" height="150" fill="#ffffff" stroke="#8a7a5c" stroke-width="4"/>
+<text x="180.0" y="366.2" font-size="32" font-weight="700" fill="#8a7a5c" text-anchor="middle">“Reimburse my</text>
+<text x="180.0" y="406.2" font-size="32" font-weight="700" fill="#8a7a5c" text-anchor="middle">New York trip”</text>
+<line x1="366.0" y1="375.0" x2="426.0" y2="375.0" stroke="#5b6672" stroke-width="6"/>
+<polygon points="446.0,375.0 426.0,389.0 426.0,361.0" fill="#5b6672"/>
+<rect x="452" y="300" width="600" height="150" fill="#ffffff" stroke="#8a7a5c" stroke-width="4"/>
+<text x="752.0" y="348.0" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">Agent finds the receipts,</text>
+<text x="752.0" y="385.5" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">applies the policy, and</text>
+<text x="752.0" y="423.0" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">prepares the payment</text>
+<line x1="1058.0" y1="375.0" x2="1118.0" y2="375.0" stroke="#5b6672" stroke-width="6"/>
+<polygon points="1138.0,375.0 1118.0,389.0 1118.0,361.0" fill="#5b6672"/>
+<rect x="1144" y="300" width="356" height="150" fill="#ffffff" stroke="#8a7a5c" stroke-width="4"/>
+<text x="1322.0" y="366.8" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">A person approves</text>
+<text x="1322.0" y="404.2" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">unusual cases</text>
+</svg>

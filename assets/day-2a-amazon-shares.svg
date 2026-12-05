@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="400" viewBox="0 0 1500 400" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Shares of Amazon's 2025 net sales and operating income by segment</title>
+<desc id="desc">Two stacked bars. Net sales: North America 59 percent, International 23 percent, AWS 18 percent, highlighted. Operating income: North America 37 percent, International 6 percent, AWS 57 percent, highlighted.</desc>
+<rect width="1500" height="400" fill="#ffffff"/>
+<text x="280" y="122" font-size="32" font-weight="700" fill="#041e42" text-anchor="end">Net sales</text>
+<rect x="300.0" y="60" width="698.7" height="96" fill="#041e42"/>
+<text x="650.8" y="120" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle">59%</text>
+<text x="650.8" y="46" font-size="28" font-weight="700" fill="#041e42" text-anchor="middle">North America</text>
+<rect x="1001.7" y="60" width="263.5" height="96" fill="#1f4e79"/>
+<text x="1134.9" y="120" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle">23%</text>
+<text x="1134.9" y="46" font-size="28" font-weight="700" fill="#1f4e79" text-anchor="middle">International</text>
+<rect x="1268.1" y="60" width="208.9" height="96" fill="#8a7a5c"/>
+<text x="1374.1" y="120" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle">18%</text>
+<text x="1374.1" y="46" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="middle">AWS</text>
+<text x="280" y="292" font-size="32" font-weight="700" fill="#041e42" text-anchor="end">Operating income</text>
+<rect x="300.0" y="230" width="434.0" height="96" fill="#041e42"/>
+<text x="518.5" y="290" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle">37%</text>
+<rect x="737.0" y="230" width="67.1" height="96" fill="#1f4e79"/>
+<text x="772.1" y="290" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">6%</text>
+<rect x="807.1" y="230" width="669.9" height="96" fill="#8a7a5c"/>
+<text x="1143.6" y="290" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle">57%</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="496" viewBox="0 0 1500 496" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Four of AI 2027's early predictions, with the status column left blank</title>
+<desc id="desc">A table. Agents are marketed as personal assistants, mid 2025. The best agents cost hundreds of dollars a month, mid 2025. Coding agents begin transforming professional work, mid 2025. AI makes a lab’s AI research 1.5 times faster, early 2026. Each status is shown as a question mark.</desc>
+<rect width="1500" height="496" fill="#ffffff"/>
+<text x="0" y="50" font-size="26" font-weight="700" fill="#1f4e79" text-anchor="start" letter-spacing="2">PREDICTION</text>
+<text x="1000" y="50" font-size="26" font-weight="700" fill="#1f4e79" text-anchor="start" letter-spacing="2">DUE</text>
+<text x="1220" y="50" font-size="26" font-weight="700" fill="#1f4e79" text-anchor="start" letter-spacing="2">STATUS</text>
+<line x1="0" y1="80" x2="1500" y2="80" stroke="#d6dadf" stroke-width="2"/>
+<text x="0" y="142" font-size="34" font-weight="600" fill="#041e42" text-anchor="start">Agents are marketed as “personal assistants”</text>
+<text x="1000" y="142" font-size="32" font-weight="400" fill="#5b6672" text-anchor="start">Mid 2025</text>
+<rect x="1222" y="104" width="246" height="54" fill="#ffffff" stroke="#b9c2cc" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="1345" y="142" font-size="32" font-weight="700" fill="#5b6672" text-anchor="middle">?</text>
+<line x1="0" y1="184" x2="1500" y2="184" stroke="#d6dadf" stroke-width="2"/>
+<text x="0" y="246" font-size="34" font-weight="600" fill="#041e42" text-anchor="start">The best agents cost hundreds of dollars a month</text>
+<text x="1000" y="246" font-size="32" font-weight="400" fill="#5b6672" text-anchor="start">Mid 2025</text>
+<rect x="1222" y="208" width="246" height="54" fill="#ffffff" stroke="#b9c2cc" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="1345" y="246" font-size="32" font-weight="700" fill="#5b6672" text-anchor="middle">?</text>
+<line x1="0" y1="288" x2="1500" y2="288" stroke="#d6dadf" stroke-width="2"/>
+<text x="0" y="350" font-size="34" font-weight="600" fill="#041e42" text-anchor="start">Coding agents begin transforming professional work</text>
+<text x="1000" y="350" font-size="32" font-weight="400" fill="#5b6672" text-anchor="start">Mid 2025</text>
+<rect x="1222" y="312" width="246" height="54" fill="#ffffff" stroke="#b9c2cc" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="1345" y="350" font-size="32" font-weight="700" fill="#5b6672" text-anchor="middle">?</text>
+<line x1="0" y1="392" x2="1500" y2="392" stroke="#d6dadf" stroke-width="2"/>
+<text x="0" y="454" font-size="34" font-weight="600" fill="#041e42" text-anchor="start">AI makes a lab’s AI research 1.5 times faster</text>
+<text x="1000" y="454" font-size="32" font-weight="400" fill="#5b6672" text-anchor="start">Early 2026</text>
+<rect x="1222" y="416" width="246" height="54" fill="#ffffff" stroke="#b9c2cc" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="1345" y="454" font-size="32" font-weight="700" fill="#5b6672" text-anchor="middle">?</text>
+</svg>

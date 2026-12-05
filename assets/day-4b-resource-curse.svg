@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="260" viewBox="0 0 1500 260" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">How oil rents can weaken democracy</title>
+<desc id="desc">Four boxes joined by arrows: oil rents, as oil sales pay for the state; fewer taxes, as rulers need not tax citizens broadly; less leverage, as citizens lose the bargain of taxes for representation; less accountability, highlighted, as patronage and repression get cheaper.</desc>
+<rect width="1500" height="260" fill="#ffffff"/>
+<rect x="0" y="10" width="345" height="240" rx="6" fill="#cdd9e6"/>
+<text x="172.5" y="78" font-size="31" font-weight="700" fill="#041e42" text-anchor="middle">Oil rents</text>
+<text x="172.5" y="140" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">Oil sales pay</text>
+<text x="172.5" y="178" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">for the state</text>
+<line x1="349" y1="130.0" x2="368" y2="130.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="382,130.0 364,119.0 364,141.0" fill="#5b6672"/>
+<rect x="385" y="10" width="345" height="240" rx="6" fill="#cdd9e6"/>
+<text x="557.5" y="78" font-size="31" font-weight="700" fill="#041e42" text-anchor="middle">Fewer taxes</text>
+<text x="557.5" y="140" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">Rulers need not tax</text>
+<text x="557.5" y="178" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">citizens broadly</text>
+<line x1="734" y1="130.0" x2="753" y2="130.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="767,130.0 749,119.0 749,141.0" fill="#5b6672"/>
+<rect x="770" y="10" width="345" height="240" rx="6" fill="#cdd9e6"/>
+<text x="942.5" y="78" font-size="31" font-weight="700" fill="#041e42" text-anchor="middle">Less leverage</text>
+<text x="942.5" y="140" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">Citizens lose the</text>
+<text x="942.5" y="178" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">bargain of taxes</text>
+<text x="942.5" y="216" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">for representation</text>
+<line x1="1119" y1="130.0" x2="1138" y2="130.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="1152,130.0 1134,119.0 1134,141.0" fill="#5b6672"/>
+<rect x="1155" y="10" width="345" height="240" rx="6" fill="#8a7a5c"/>
+<text x="1327.5" y="78" font-size="31" font-weight="700" fill="#ffffff" text-anchor="middle">Less accountability</text>
+<text x="1327.5" y="140" font-size="28" font-weight="400" fill="#ffffff" text-anchor="middle">Patronage and</text>
+<text x="1327.5" y="178" font-size="28" font-weight="400" fill="#ffffff" text-anchor="middle">repression get</text>
+<text x="1327.5" y="216" font-size="28" font-weight="400" fill="#ffffff" text-anchor="middle">cheaper</text>
+</svg>

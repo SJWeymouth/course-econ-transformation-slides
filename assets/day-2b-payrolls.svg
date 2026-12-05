@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="560" viewBox="0 0 1500 560" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">U.S. payroll employment, January 2010 to October 2026, millions of jobs, with the September 2013 Frey and Osborne estimate marked</title>
+<desc id="desc">A monthly line of payroll employment in millions: 129.8 in January 2010, 136.8 in September 2013, 130.4 in April 2020, 158.3 in December 2024, and 159.3 in October 2026. A highlighted vertical line at September 2013 marks the Frey and Osborne estimate that 47 percent of U.S. employment was at high risk of automation.</desc>
+<rect width="1500" height="560" fill="#ffffff"/>
+<text x="0" y="40" font-size="28" font-weight="600" letter-spacing="1.2" fill="#1f4e79">U.S. PAYROLL EMPLOYMENT, MILLIONS OF JOBS, MONTHLY</text>
+<line x1="110" y1="445.2" x2="1270" y2="445.2" stroke="#e3e8ee" stroke-width="2"/>
+<text x="96" y="455.2" font-size="28" font-weight="400" fill="#5b6672" text-anchor="end">130</text>
+<line x1="110" y1="343.8" x2="1270" y2="343.8" stroke="#e3e8ee" stroke-width="2"/>
+<text x="96" y="353.8" font-size="28" font-weight="400" fill="#5b6672" text-anchor="end">140</text>
+<line x1="110" y1="242.2" x2="1270" y2="242.2" stroke="#e3e8ee" stroke-width="2"/>
+<text x="96" y="252.2" font-size="28" font-weight="400" fill="#5b6672" text-anchor="end">150</text>
+<line x1="110" y1="140.8" x2="1270" y2="140.8" stroke="#e3e8ee" stroke-width="2"/>
+<text x="96" y="150.8" font-size="28" font-weight="400" fill="#5b6672" text-anchor="end">160</text>
+<text x="110.0" y="540" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">2010</text>
+<text x="387.0" y="540" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">2014</text>
+<text x="664.0" y="540" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">2018</text>
+<text x="941.0" y="540" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">2022</text>
+<text x="1218.1" y="540" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">2026</text>
+<line x1="363.9" y1="80" x2="363.9" y2="496" stroke="#8a7a5c" stroke-width="5" stroke-dasharray="12 8"/>
+<text x="379.9" y="108" font-size="30" font-weight="700" fill="#8a7a5c" text-anchor="start">Sept. 2013: 47% of jobs at high risk</text>
+<path d="M110.0 447.3 L115.8 448.2 L121.5 446.6 L127.3 444.0 L133.1 438.7 L138.9 440.1 L144.6 441.0 L150.4 441.0 L156.2 441.8 L161.9 439.0 L167.7 437.6 L173.5 436.8 L179.3 436.8 L185.0 434.5 L190.8 432.2 L196.6 429.0 L202.3 428.0 L208.1 425.7 L213.9 425.0 L219.7 423.7 L225.4 421.5 L231.2 419.3 L237.0 417.9 L242.7 415.9 L248.5 412.3 L254.3 409.6 L260.0 407.2 L265.8 406.4 L271.6 405.3 L277.4 404.5 L283.1 403.1 L288.9 401.2 L294.7 399.4 L300.4 397.9 L306.2 396.3 L312.0 393.7 L317.8 391.9 L323.5 389.0 L329.3 387.5 L335.1 385.6 L340.8 383.4 L346.6 381.5 L352.4 380.4 L358.2 377.8 L363.9 376.0 L369.7 373.8 L375.5 371.0 L381.2 370.4 L387.0 368.5 L392.8 367.0 L398.6 364.2 L404.3 361.0 L410.1 358.8 L415.9 355.4 L421.6 353.2 L427.4 351.2 L433.2 348.2 L439.0 345.8 L444.7 342.8 L450.5 340.1 L456.3 338.0 L462.0 335.4 L467.8 334.4 L473.6 331.6 L479.4 328.1 L485.1 326.4 L490.9 323.5 L496.7 322.2 L502.4 320.7 L508.2 317.6 L514.0 315.2 L519.8 312.5 L525.5 311.2 L531.3 309.2 L537.1 306.6 L542.8 304.6 L548.6 304.2 L554.4 301.7 L560.1 297.9 L565.9 296.4 L571.7 293.3 L577.5 292.3 L583.2 291.1 L589.0 288.9 L594.8 286.6 L600.5 284.4 L606.3 283.2 L612.1 281.1 L617.9 279.0 L623.6 276.9 L629.4 275.0 L635.2 273.5 L640.9 272.6 L646.7 271.2 L652.5 268.9 L658.3 267.4 L664.0 266.0 L669.8 262.0 L675.6 259.7 L681.3 258.3 L687.1 255.0 L692.9 252.8 L698.7 252.2 L704.4 249.6 L710.2 248.8 L716.0 247.1 L721.7 246.1 L727.5 244.2 L733.3 241.6 L739.1 241.6 L744.8 239.3 L750.6 236.3 L756.4 236.0 L762.1 233.7 L767.9 232.7 L773.7 230.4 L779.5 228.4 L785.2 227.4 L791.0 225.3 L796.8 224.0 L802.5 221.6 L808.3 219.0 L814.1 233.2 L819.9 440.9 L825.6 414.4 L831.4 367.4 L837.2 351.3 L842.9 335.4 L848.7 325.8 L854.5 318.8 L860.2 316.0 L866.0 317.9 L871.8 314.7 L877.6 309.4 L883.3 300.8 L889.1 297.2 L894.9 292.3 L900.6 284.7 L906.4 275.1 L912.2 269.5 L918.0 264.9 L923.7 256.7 L929.5 250.1 L935.3 244.1 L941.0 242.2 L946.8 233.9 L952.6 228.9 L958.4 225.8 L964.1 222.7 L969.9 218.3 L975.7 211.1 L981.4 208.1 L987.2 205.9 L993.0 202.3 L998.8 199.2 L1004.5 198.2 L1010.3 193.8 L1016.1 190.8 L1021.8 190.1 L1027.6 187.7 L1033.4 184.9 L1039.2 182.6 L1044.9 180.9 L1050.7 178.7 L1056.5 177.1 L1062.2 175.5 L1068.0 174.2 L1073.8 172.7 L1079.6 170.9 L1085.3 168.8 L1091.1 166.5 L1096.9 165.8 L1102.6 165.0 L1108.4 164.1 L1114.2 163.6 L1120.0 163.5 L1125.7 161.9 L1131.5 161.6 L1137.3 160.2 L1143.0 157.8 L1148.8 158.3 L1154.6 157.9 L1160.3 157.2 L1166.1 156.1 L1171.9 156.0 L1177.7 156.2 L1183.4 155.5 L1189.2 156.3 L1195.0 155.5 L1200.7 156.9 L1206.5 156.5 L1212.3 156.7 L1218.1 155.0 L1223.8 156.6 L1229.6 154.5 L1235.4 153.0 L1241.1 152.3 L1246.9 152.0 L1252.7 152.1 L1258.5 150.2 L1264.2 149.6 L1270.0 147.9" fill="none" stroke="#041e42" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="363.9" cy="376.0" r="8" fill="#041e42"/>
+<text x="377.9" y="420.0" font-size="30" font-weight="700" fill="#041e42" text-anchor="start">136.8</text>
+<circle cx="819.9" cy="440.9" r="8" fill="#041e42"/>
+<text x="833.9" y="452.9" font-size="30" font-weight="700" fill="#041e42" text-anchor="start">130.4, Apr. 2020</text>
+<circle cx="1270.0" cy="147.9" r="8" fill="#041e42"/>
+<text x="1286.0" y="157.9" font-size="30" font-weight="700" fill="#041e42" text-anchor="start">159.3</text>
+<text x="1286.0" y="191.9" font-size="26" font-weight="400" fill="#5b6672" text-anchor="start">Oct. 2026</text>
+</svg>

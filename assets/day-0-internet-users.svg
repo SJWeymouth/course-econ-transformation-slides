@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="600" viewBox="0 0 1400 600" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">People using the internet worldwide, 1990 to 2025</title>
+<desc id="desc">A line chart in billions of people: almost none in 1990, 0.4 billion in 2000, 2.0 billion in 2010, and 6.0 billion in 2025, highlighted.</desc>
+<rect width="1400" height="600" fill="#ffffff"/>
+<text x="70.0" y="40.0" font-size="28" font-weight="600" fill="#1f4e79" text-anchor="start" letter-spacing="1.2">PEOPLE USING THE INTERNET, BILLIONS</text>
+<line x1="70" y1="530.0" x2="1240" y2="530.0" stroke="#cdd9e6" stroke-width="2"/>
+<text x="56.0" y="541.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="end" >0</text>
+<line x1="70" y1="404.3" x2="1240" y2="404.3" stroke="#cdd9e6" stroke-width="2"/>
+<text x="56.0" y="415.3" font-size="30" font-weight="400" fill="#5b6672" text-anchor="end" >2</text>
+<line x1="70" y1="278.6" x2="1240" y2="278.6" stroke="#cdd9e6" stroke-width="2"/>
+<text x="56.0" y="289.6" font-size="30" font-weight="400" fill="#5b6672" text-anchor="end" >4</text>
+<line x1="70" y1="152.9" x2="1240" y2="152.9" stroke="#cdd9e6" stroke-width="2"/>
+<text x="56.0" y="163.9" font-size="30" font-weight="400" fill="#5b6672" text-anchor="end" >6</text>
+<line x1="70" y1="530" x2="1240" y2="530" stroke="#5b6672" stroke-width="2"/>
+<line x1="70.0" y1="530" x2="70.0" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="70.0" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >1990</text>
+<line x1="404.3" y1="530" x2="404.3" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="404.3" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >2000</text>
+<line x1="738.6" y1="530" x2="738.6" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="738.6" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >2010</text>
+<line x1="1072.9" y1="530" x2="1072.9" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="1072.9" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >2020</text>
+<polygon points="70.0,530 70.0,529.8 103.4,529.7 136.9,529.6 170.3,529.4 203.7,528.7 237.1,527.5 270.6,525.5 304.0,522.7 337.4,518.6 370.9,512.8 404.3,505.4 437.7,499.0 471.1,489.1 504.6,482.2 538.0,473.9 571.4,465.5 604.9,458.0 638.3,444.4 671.7,432.1 705.1,420.0 738.6,405.0 772.0,392.3 805.4,379.8 838.9,368.8 872.3,357.1 905.7,343.4 939.1,323.7 972.6,308.4 1006.0,291.0 1039.4,266.5 1072.9,233.3 1106.3,212.4 1139.7,193.6 1173.1,179.3 1206.6,165.7 1240.0,149.9 1240.0,530" fill="#041e42" fill-opacity="0.1" stroke="none"/>
+<polyline points="70.0,529.8 103.4,529.7 136.9,529.6 170.3,529.4 203.7,528.7 237.1,527.5 270.6,525.5 304.0,522.7 337.4,518.6 370.9,512.8 404.3,505.4 437.7,499.0 471.1,489.1 504.6,482.2 538.0,473.9 571.4,465.5 604.9,458.0 638.3,444.4 671.7,432.1 705.1,420.0 738.6,405.0 772.0,392.3 805.4,379.8 838.9,368.8 872.3,357.1 905.7,343.4 939.1,323.7 972.6,308.4 1006.0,291.0 1039.4,266.5 1072.9,233.3 1106.3,212.4 1139.7,193.6 1173.1,179.3 1206.6,165.7 1240.0,149.9" fill="none" stroke="#041e42" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="404.3" cy="505.4" r="9" fill="#041e42"/>
+<text x="394.3" y="479.4" font-size="30" font-weight="400" fill="#5b6672" text-anchor="end" >0.4</text>
+<circle cx="738.6" cy="405.0" r="9" fill="#041e42"/>
+<text x="728.6" y="379.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="end" >2.0</text>
+<circle cx="1240.0" cy="149.9" r="11" fill="#8a7a5c"/>
+<text x="1262.0" y="160.9" font-size="34" font-weight="700" fill="#8a7a5c" text-anchor="start" >6.0</text>
+</svg>

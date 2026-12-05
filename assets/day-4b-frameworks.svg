@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="320" viewBox="0 0 1500 320" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">The decisions a firm makes under a voluntary safety framework</title>
+<desc id="desc">Under the heading "The firm," four boxes joined by arrows: sets thresholds, which capabilities count as dangerous; runs the tests, what evidence measures the risk; judges safeguards, whether the remaining risk is acceptable; decides, highlighted, whether to develop, restrict, release, or pause.</desc>
+<rect width="1500" height="320" fill="#ffffff"/>
+<text x="0" y="34" font-size="26" font-weight="600" letter-spacing="1.2" fill="#1f4e79" text-anchor="start">THE FIRM</text>
+<rect x="0" y="70" width="345" height="240" rx="6" fill="#cdd9e6"/>
+<text x="172.5" y="138" font-size="31" font-weight="700" fill="#041e42" text-anchor="middle">Sets thresholds</text>
+<text x="172.5" y="200" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">Which capabilities</text>
+<text x="172.5" y="238" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">count as</text>
+<text x="172.5" y="276" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">dangerous?</text>
+<line x1="349" y1="190.0" x2="368" y2="190.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="382,190.0 364,179.0 364,201.0" fill="#5b6672"/>
+<rect x="385" y="70" width="345" height="240" rx="6" fill="#cdd9e6"/>
+<text x="557.5" y="138" font-size="31" font-weight="700" fill="#041e42" text-anchor="middle">Runs the tests</text>
+<text x="557.5" y="200" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">What evidence</text>
+<text x="557.5" y="238" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">measures</text>
+<text x="557.5" y="276" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">the risk?</text>
+<line x1="734" y1="190.0" x2="753" y2="190.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="767,190.0 749,179.0 749,201.0" fill="#5b6672"/>
+<rect x="770" y="70" width="345" height="240" rx="6" fill="#cdd9e6"/>
+<text x="942.5" y="138" font-size="31" font-weight="700" fill="#041e42" text-anchor="middle">Judges safeguards</text>
+<text x="942.5" y="200" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">Is the</text>
+<text x="942.5" y="238" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">remaining risk</text>
+<text x="942.5" y="276" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">acceptable?</text>
+<line x1="1119" y1="190.0" x2="1138" y2="190.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="1152,190.0 1134,179.0 1134,201.0" fill="#5b6672"/>
+<rect x="1155" y="70" width="345" height="240" rx="6" fill="#8a7a5c"/>
+<text x="1327.5" y="138" font-size="31" font-weight="700" fill="#ffffff" text-anchor="middle">Decides</text>
+<text x="1327.5" y="200" font-size="28" font-weight="400" fill="#ffffff" text-anchor="middle">Develop, restrict,</text>
+<text x="1327.5" y="238" font-size="28" font-weight="400" fill="#ffffff" text-anchor="middle">release,</text>
+<text x="1327.5" y="276" font-size="28" font-weight="400" fill="#ffffff" text-anchor="middle">or pause?</text>
+</svg>

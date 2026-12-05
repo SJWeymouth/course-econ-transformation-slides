@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="706" viewBox="0 0 1600 706" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Federal moves against state AI laws and the states' own laws, July 2025 to June 2026</title>
+<desc id="desc">A timeline with Washington on the left and the states on the right. July 2025: the Senate votes 99 to 1 to drop a ban on state AI laws. December 2025: Trump orders agencies to challenge state AI laws, and New York enacts a law on large AI developers. January 2026: the Justice Department sets up a task force to sue states, and California's and Texas's AI laws take effect. March 2026: the White House asks Congress to preempt state laws. April 2026, highlighted: the Justice Department joins xAI's suit, and a court suspends Colorado's law. May 2026, highlighted: Colorado replaces its law with a disclosure rule. June 2026: House members draft a preemption bill, which has not passed.</desc>
+<rect width="1600" height="706" fill="#ffffff"/>
+<text x="688" y="44" font-size="27" font-weight="700" fill="#1f4e79" text-anchor="end" letter-spacing="1.5">WASHINGTON</text>
+<text x="912" y="44" font-size="27" font-weight="700" fill="#8a7a5c" text-anchor="start" letter-spacing="1.5">THE STATES</text>
+<line x1="800" y1="74" x2="800" y2="700" stroke="#cdd9e6" stroke-width="4"/>
+<rect x="726" y="85.9" width="148" height="44" rx="22" fill="#041e42"/>
+<text x="800" y="116.9" font-size="25" font-weight="700" fill="#ffffff" text-anchor="middle">July 2025</text>
+<line x1="724" y1="109.9" x2="702" y2="109.9" stroke="#cdd9e6" stroke-width="3"/>
+<text x="688" y="119.9" font-size="28" font-weight="400" fill="#041e42" text-anchor="end">Senate votes 99 to 1 to</text>
+<text x="688" y="155.8" font-size="28" font-weight="400" fill="#041e42" text-anchor="end">drop a ban on state AI laws</text>
+<rect x="726" y="187.6" width="148" height="44" rx="22" fill="#041e42"/>
+<text x="800" y="218.6" font-size="25" font-weight="700" fill="#ffffff" text-anchor="middle">Dec. 2025</text>
+<line x1="724" y1="211.6" x2="702" y2="211.6" stroke="#cdd9e6" stroke-width="3"/>
+<text x="688" y="221.6" font-size="28" font-weight="400" fill="#041e42" text-anchor="end">Trump orders agencies to challenge state AI laws</text>
+<line x1="876" y1="211.6" x2="898" y2="211.6" stroke="#cdd9e6" stroke-width="3"/>
+<text x="912" y="221.6" font-size="28" font-weight="400" fill="#041e42" text-anchor="start">New York enacts a law on large AI developers</text>
+<rect x="726" y="253.4" width="148" height="44" rx="22" fill="#041e42"/>
+<text x="800" y="284.4" font-size="25" font-weight="700" fill="#ffffff" text-anchor="middle">Jan. 2026</text>
+<line x1="724" y1="277.4" x2="702" y2="277.4" stroke="#cdd9e6" stroke-width="3"/>
+<text x="688" y="287.4" font-size="28" font-weight="400" fill="#041e42" text-anchor="end">Justice Department sets up</text>
+<text x="688" y="323.3" font-size="28" font-weight="400" fill="#041e42" text-anchor="end">a task force to sue states</text>
+<line x1="876" y1="277.4" x2="898" y2="277.4" stroke="#cdd9e6" stroke-width="3"/>
+<text x="912" y="287.4" font-size="28" font-weight="400" fill="#041e42" text-anchor="start">California’s and Texas’s AI laws take effect</text>
+<rect x="726" y="355.1" width="148" height="44" rx="22" fill="#041e42"/>
+<text x="800" y="386.1" font-size="25" font-weight="700" fill="#ffffff" text-anchor="middle">Mar. 2026</text>
+<line x1="724" y1="379.1" x2="702" y2="379.1" stroke="#cdd9e6" stroke-width="3"/>
+<text x="688" y="389.1" font-size="28" font-weight="400" fill="#041e42" text-anchor="end">White House asks Congress to preempt state laws</text>
+<rect x="726" y="421.0" width="148" height="44" rx="22" fill="#8a7a5c"/>
+<text x="800" y="452.0" font-size="25" font-weight="700" fill="#ffffff" text-anchor="middle">Apr. 2026</text>
+<line x1="724" y1="445.0" x2="702" y2="445.0" stroke="#cdd9e6" stroke-width="3"/>
+<text x="688" y="455.0" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="end">Justice Department joins xAI’s suit,</text>
+<text x="688" y="490.8" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="end">and a court suspends Colorado’s law</text>
+<rect x="726" y="522.6" width="148" height="44" rx="22" fill="#8a7a5c"/>
+<text x="800" y="553.6" font-size="25" font-weight="700" fill="#ffffff" text-anchor="middle">May 2026</text>
+<line x1="876" y1="546.6" x2="898" y2="546.6" stroke="#cdd9e6" stroke-width="3"/>
+<text x="912" y="556.6" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="start">Colorado replaces its law with a disclosure rule</text>
+<rect x="726" y="588.5" width="148" height="44" rx="22" fill="#041e42"/>
+<text x="800" y="619.5" font-size="25" font-weight="700" fill="#ffffff" text-anchor="middle">June 2026</text>
+<line x1="724" y1="612.5" x2="702" y2="612.5" stroke="#cdd9e6" stroke-width="3"/>
+<text x="688" y="622.5" font-size="28" font-weight="400" fill="#041e42" text-anchor="end">House members draft a preemption</text>
+<text x="688" y="658.3" font-size="28" font-weight="400" fill="#041e42" text-anchor="end">bill, which has not passed</text>
+</svg>

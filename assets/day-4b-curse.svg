@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="520" viewBox="0 0 1500 520" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">How labor-replacing AI could weaken the incentive to invest in people</title>
+<desc id="desc">Two rows of three boxes joined by arrows. Today: people work and pay taxes; states and firms gain revenue and power; so they invest in people through schools, health care, and wages. With labor-replacing AI: AI does the work; revenue comes from the firms that own AI; so there is less reason to invest in people, highlighted.</desc>
+<rect width="1500" height="520" fill="#ffffff"/>
+<text x="220" y="155.0" font-size="32" font-weight="700" fill="#041e42" text-anchor="end">Today</text>
+<rect x="250" y="70" width="360" height="150" rx="6" fill="#cdd9e6"/>
+<text x="430.0" y="136.8" font-size="30" font-weight="400" fill="#041e42" text-anchor="middle">People work</text>
+<text x="430.0" y="174.2" font-size="30" font-weight="400" fill="#041e42" text-anchor="middle">and pay taxes</text>
+<line x1="620" y1="145.0" x2="671" y2="145.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="685,145.0 667,134.0 667,156.0" fill="#5b6672"/>
+<rect x="695" y="70" width="360" height="150" rx="6" fill="#cdd9e6"/>
+<text x="875.0" y="136.8" font-size="30" font-weight="400" fill="#041e42" text-anchor="middle">States and firms gain</text>
+<text x="875.0" y="174.2" font-size="30" font-weight="400" fill="#041e42" text-anchor="middle">revenue and power</text>
+<line x1="1065" y1="145.0" x2="1116" y2="145.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="1130,145.0 1112,134.0 1112,156.0" fill="#5b6672"/>
+<rect x="1140" y="70" width="360" height="150" rx="6" fill="#cdd9e6"/>
+<text x="1320.0" y="136.8" font-size="30" font-weight="400" fill="#041e42" text-anchor="middle">They invest in people:</text>
+<text x="1320.0" y="174.2" font-size="30" font-weight="400" fill="#041e42" text-anchor="middle">schools, health, wages</text>
+<text x="220" y="377.0" font-size="32" font-weight="700" fill="#041e42" text-anchor="end">With labor-</text>
+<text x="220" y="415.0" font-size="32" font-weight="700" fill="#041e42" text-anchor="end">replacing AI</text>
+<rect x="250" y="310" width="360" height="150" rx="6" fill="#cdd9e6"/>
+<text x="430.0" y="376.8" font-size="30" font-weight="400" fill="#041e42" text-anchor="middle">AI does</text>
+<text x="430.0" y="414.2" font-size="30" font-weight="400" fill="#041e42" text-anchor="middle">the work</text>
+<line x1="620" y1="385.0" x2="671" y2="385.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="685,385.0 667,374.0 667,396.0" fill="#5b6672"/>
+<rect x="695" y="310" width="360" height="150" rx="6" fill="#cdd9e6"/>
+<text x="875.0" y="376.8" font-size="30" font-weight="400" fill="#041e42" text-anchor="middle">Revenue comes from</text>
+<text x="875.0" y="414.2" font-size="30" font-weight="400" fill="#041e42" text-anchor="middle">the firms that own AI</text>
+<line x1="1065" y1="385.0" x2="1116" y2="385.0" stroke="#5b6672" stroke-width="5"/>
+<polygon points="1130,385.0 1112,374.0 1112,396.0" fill="#5b6672"/>
+<rect x="1140" y="310" width="360" height="150" rx="6" fill="#8a7a5c"/>
+<text x="1320.0" y="376.8" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">Less reason to</text>
+<text x="1320.0" y="414.2" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">invest in people</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Share of employment in occupations exposed to generative AI, by country income group and sex, 2025</title>
+<desc id="desc">Grouped bars in percent of employment, men then women highlighted. World: men 21, women 28. High income: men 28, women 41. Upper-middle income: men 21, women 30. Lower-middle income: men 20, women 19. Low income: men 11, women 11.</desc>
+<rect width="1000" height="650" fill="#ffffff"/>
+<text x="0" y="40" font-size="26" font-weight="600" letter-spacing="1.2" fill="#1f4e79">PERCENT OF JOBS IN AN EXPOSED OCCUPATION, 2025</text>
+<rect x="330" y="66" width="28" height="28" fill="#041e42"/>
+<text x="370" y="90" font-size="28" font-weight="600" fill="#041e42" text-anchor="start">Men</text>
+<rect x="480" y="66" width="28" height="28" fill="#8a7a5c"/>
+<text x="520" y="90" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="start">Women</text>
+<text x="312" y="170.0" font-size="30" font-weight="700" fill="#041e42" text-anchor="end">World</text>
+<rect x="330" y="120" width="280.0" height="36" fill="#041e42"/>
+<text x="622.0" y="148.8" font-size="28" font-weight="400" fill="#041e42" text-anchor="start">21</text>
+<rect x="330" y="162" width="373.3" height="36" fill="#8a7a5c"/>
+<text x="715.3" y="190.8" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="start">28</text>
+<line x1="0" y1="212" x2="1000" y2="212" stroke="#e3e8ee" stroke-width="2"/>
+<text x="312" y="274.0" font-size="30" font-weight="400" fill="#041e42" text-anchor="end">High income</text>
+<rect x="330" y="224" width="373.3" height="36" fill="#041e42"/>
+<text x="715.3" y="252.8" font-size="28" font-weight="400" fill="#041e42" text-anchor="start">28</text>
+<rect x="330" y="266" width="546.7" height="36" fill="#8a7a5c"/>
+<text x="888.7" y="294.8" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="start">41</text>
+<text x="312" y="378.0" font-size="30" font-weight="400" fill="#041e42" text-anchor="end">Upper-middle income</text>
+<rect x="330" y="328" width="280.0" height="36" fill="#041e42"/>
+<text x="622.0" y="356.8" font-size="28" font-weight="400" fill="#041e42" text-anchor="start">21</text>
+<rect x="330" y="370" width="400.0" height="36" fill="#8a7a5c"/>
+<text x="742.0" y="398.8" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="start">30</text>
+<text x="312" y="482.0" font-size="30" font-weight="400" fill="#041e42" text-anchor="end">Lower-middle income</text>
+<rect x="330" y="432" width="266.7" height="36" fill="#041e42"/>
+<text x="608.7" y="460.8" font-size="28" font-weight="400" fill="#041e42" text-anchor="start">20</text>
+<rect x="330" y="474" width="253.3" height="36" fill="#8a7a5c"/>
+<text x="595.3" y="502.8" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="start">19</text>
+<text x="312" y="586.0" font-size="30" font-weight="400" fill="#041e42" text-anchor="end">Low income</text>
+<rect x="330" y="536" width="146.7" height="36" fill="#041e42"/>
+<text x="488.7" y="564.8" font-size="28" font-weight="400" fill="#041e42" text-anchor="start">11</text>
+<rect x="330" y="578" width="146.7" height="36" fill="#8a7a5c"/>
+<text x="488.7" y="606.8" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="start">11</text>
+</svg>

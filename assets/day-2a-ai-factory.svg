@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="520" viewBox="0 0 1500 520" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">The data loop at the center of an AI-native firm</title>
+<desc id="desc">Four boxes in a loop: more customers use the service; their use produces data; the data improve predictions and decisions; better decisions improve the service, highlighted, which attracts more use.</desc>
+<rect width="1500" height="520" fill="#ffffff"/>
+<rect x="80" y="40" width="400" height="140" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="280.0" y="100.7" font-size="34" font-weight="700" fill="#041e42" text-anchor="middle">More customers</text>
+<text x="280.0" y="143.2" font-size="34" font-weight="700" fill="#041e42" text-anchor="middle">use the service</text>
+<rect x="1020" y="40" width="400" height="140" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="1220.0" y="100.7" font-size="34" font-weight="700" fill="#041e42" text-anchor="middle">Their use</text>
+<text x="1220.0" y="143.2" font-size="34" font-weight="700" fill="#041e42" text-anchor="middle">produces data</text>
+<rect x="1020" y="340" width="400" height="140" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="1220.0" y="400.6" font-size="34" font-weight="700" fill="#041e42" text-anchor="middle">Data improve</text>
+<text x="1220.0" y="443.1" font-size="34" font-weight="700" fill="#041e42" text-anchor="middle">predictions</text>
+<rect x="80" y="340" width="400" height="140" fill="#ffffff" stroke="#8a7a5c" stroke-width="4"/>
+<text x="280.0" y="400.6" font-size="34" font-weight="700" fill="#8a7a5c" text-anchor="middle">A better service</text>
+<text x="280.0" y="443.1" font-size="34" font-weight="700" fill="#8a7a5c" text-anchor="middle">attracts more use</text>
+<line x1="490.0" y1="110.0" x2="988.0" y2="110.0" stroke="#5b6672" stroke-width="7"/>
+<polygon points="1010.0,110.0 988.0,125.4 988.0,94.6" fill="#5b6672"/>
+<line x1="1220.0" y1="190.0" x2="1220.0" y2="308.0" stroke="#5b6672" stroke-width="7"/>
+<polygon points="1220.0,330.0 1204.6,308.0 1235.4,308.0" fill="#5b6672"/>
+<line x1="1010.0" y1="410.0" x2="512.0" y2="410.0" stroke="#5b6672" stroke-width="7"/>
+<polygon points="490.0,410.0 512.0,394.6 512.0,425.4" fill="#5b6672"/>
+<line x1="280.0" y1="330.0" x2="280.0" y2="212.0" stroke="#5b6672" stroke-width="7"/>
+<polygon points="280.0,190.0 295.4,212.0 264.6,212.0" fill="#5b6672"/>
+</svg>

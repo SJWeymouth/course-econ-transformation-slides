@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="600" viewBox="0 0 1300 600" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Two AI firms deciding whether to pause or race</title>
+<desc id="desc">A two-by-two table. Rows: Firm A pauses or races. Columns: Firm B pauses or races. Both pause: lower risk, both give up speed. A pauses and B races: A falls behind and B sets the pace. A races and B pauses: B falls behind and A sets the pace. Both race, highlighted: neither falls behind, and risk rises.</desc>
+<rect width="1300" height="600" fill="#ffffff"/>
+<text x="770" y="40" font-size="26" font-weight="600" fill="#1f4e79" text-anchor="middle" letter-spacing="1.2">FIRM B</text>
+<text x="550.0" y="90" font-size="30" font-weight="700" fill="#041e42" text-anchor="middle">Pauses</text>
+<text x="990.0" y="90" font-size="30" font-weight="700" fill="#041e42" text-anchor="middle">Races</text>
+<text x="40" y="320" font-size="26" font-weight="600" fill="#1f4e79" text-anchor="start" letter-spacing="1.2">FIRM A</text>
+<text x="306" y="225.0" font-size="30" font-weight="700" fill="#041e42" text-anchor="end">Pauses</text>
+<text x="306" y="435.0" font-size="30" font-weight="700" fill="#041e42" text-anchor="end">Races</text>
+<rect x="336" y="116" width="428" height="198" rx="6" fill="#cdd9e6"/>
+<text x="550.0" y="206.2" font-size="32" font-weight="400" fill="#041e42" text-anchor="middle">Lower risk</text>
+<text x="550.0" y="246.2" font-size="32" font-weight="400" fill="#041e42" text-anchor="middle">Both give up speed</text>
+<rect x="776" y="116" width="428" height="198" rx="6" fill="#cdd9e6"/>
+<text x="990.0" y="206.2" font-size="32" font-weight="400" fill="#041e42" text-anchor="middle">A falls behind</text>
+<text x="990.0" y="246.2" font-size="32" font-weight="400" fill="#041e42" text-anchor="middle">B sets the pace</text>
+<rect x="336" y="326" width="428" height="198" rx="6" fill="#cdd9e6"/>
+<text x="550.0" y="416.2" font-size="32" font-weight="400" fill="#041e42" text-anchor="middle">B falls behind</text>
+<text x="550.0" y="456.2" font-size="32" font-weight="400" fill="#041e42" text-anchor="middle">A sets the pace</text>
+<rect x="776" y="326" width="428" height="198" rx="6" fill="#8a7a5c"/>
+<text x="990.0" y="416.2" font-size="32" font-weight="700" fill="#ffffff" text-anchor="middle">Neither falls behind</text>
+<text x="990.0" y="456.2" font-size="32" font-weight="700" fill="#ffffff" text-anchor="middle">Risk rises</text>
+</svg>
