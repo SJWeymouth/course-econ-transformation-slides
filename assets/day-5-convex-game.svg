@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">A convex game with three groups (illustrative values)</title>
+<desc id="desc">Bars of the value a coalition creates. One group alone creates 0. Any two groups create 4: the second group adds 4. All three groups create 12: the third group adds 8 to the 4 the first two created. Each group adds 0, 4, or 8, depending on when it joins, and its average addition is 4.</desc>
+<rect width="960" height="600" fill="#ffffff"/>
+<rect x="30" y="22" width="30" height="30" fill="#041e42"/>
+<text x="72" y="47" font-size="28" font-weight="600" fill="#041e42" text-anchor="start">Added by the group that joins</text>
+<rect x="540" y="22" width="30" height="30" fill="#cdd9e6"/>
+<text x="582" y="47" font-size="28" font-weight="600" fill="#5b6672" text-anchor="start">Created before it joined</text>
+<text x="190" y="434" font-size="44" font-weight="700" fill="#041e42" text-anchor="middle">0</text>
+<line x1="280.0" y1="452" x2="390.0" y2="452" stroke="#5b6672" stroke-width="2" stroke-dasharray="5 6"/>
+<text x="190" y="496" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">One group alone</text>
+<rect x="390.0" y="340" width="180" height="112" fill="#041e42"/>
+<text x="480" y="411.0" font-size="42" font-weight="700" fill="#ffffff" text-anchor="middle">+4</text>
+<text x="480" y="322" font-size="44" font-weight="700" fill="#041e42" text-anchor="middle">4</text>
+<line x1="570.0" y1="340" x2="680.0" y2="340" stroke="#5b6672" stroke-width="2" stroke-dasharray="5 6"/>
+<text x="480" y="496" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">Any two groups</text>
+<rect x="680.0" y="340" width="180" height="112" fill="#cdd9e6"/>
+<rect x="680.0" y="116" width="180" height="224" fill="#041e42"/>
+<text x="770" y="243.0" font-size="42" font-weight="700" fill="#ffffff" text-anchor="middle">+8</text>
+<text x="770" y="98" font-size="44" font-weight="700" fill="#041e42" text-anchor="middle">12</text>
+<text x="770" y="496" font-size="30" font-weight="600" fill="#041e42" text-anchor="middle">All three groups</text>
+<line x1="60" y1="452" x2="900" y2="452" stroke="#041e42" stroke-width="3"/>
+<line x1="60" y1="526" x2="900" y2="526" stroke="#cdd9e6" stroke-width="2"/>
+<text x="480" y="578" font-size="32" font-weight="700" fill="#8a7a5c" text-anchor="middle">Average added by each group: (0 + 4 + 8) ÷ 3 = 4</text>
+</svg>

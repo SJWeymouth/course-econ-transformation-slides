@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="570" viewBox="0 0 1560 570" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">The four group-project simulations and the two coalitions in each</title>
+<desc id="desc">Four rows, in running order. Brazil: adopt the Senate's EU-style AI bill? Coalition A, Rights and the European Model; Coalition B, Innovation and Flexibility. India: a new law on AI in election campaigns? Coalition A, Election Integrity; Coalition B, Free Expression and Practical Limits. United States: insure and retrain workers displaced by AI? Coalition A, Worker Protection; Coalition B, Growth and Fiscal Restraint. Ireland: back a 600 MW AI data-center campus? Coalition A, Growth and Investment; Coalition B, Climate and Grid Stability.</desc>
+<rect width="1560" height="570" fill="#ffffff"/>
+<text x="630" y="30" font-size="24" font-weight="700" fill="#8a7a5c" text-anchor="start" letter-spacing="1.5">COALITION A</text>
+<text x="1110" y="30" font-size="24" font-weight="700" fill="#8a7a5c" text-anchor="start" letter-spacing="1.5">COALITION B</text>
+<line x1="0" y1="46" x2="1560" y2="46" stroke="#041e42" stroke-width="2"/>
+<text x="0" y="102" font-size="30" font-weight="700" fill="#041e42" text-anchor="start" letter-spacing="1.2">BRAZIL</text>
+<text x="0" y="144" font-size="27" font-weight="400" fill="#5b6672" text-anchor="start">Adopt the Senate’s EU-style AI bill?</text>
+<text x="630" y="105" font-size="32" font-weight="600" fill="#041e42" text-anchor="start">Rights and the</text>
+<text x="630" y="143" font-size="32" font-weight="600" fill="#041e42" text-anchor="start">European Model</text>
+<text x="1110" y="124" font-size="32" font-weight="600" fill="#1f4e79" text-anchor="start">Innovation and Flexibility</text>
+<line x1="0" y1="178" x2="1560" y2="178" stroke="#cdd9e6" stroke-width="1.5"/>
+<text x="0" y="230" font-size="30" font-weight="700" fill="#041e42" text-anchor="start" letter-spacing="1.2">INDIA</text>
+<text x="0" y="272" font-size="27" font-weight="400" fill="#5b6672" text-anchor="start">A new law on AI in election campaigns?</text>
+<text x="630" y="252" font-size="32" font-weight="600" fill="#041e42" text-anchor="start">Election Integrity</text>
+<text x="1110" y="233" font-size="32" font-weight="600" fill="#1f4e79" text-anchor="start">Free Expression and</text>
+<text x="1110" y="271" font-size="32" font-weight="600" fill="#1f4e79" text-anchor="start">Practical Limits</text>
+<line x1="0" y1="306" x2="1560" y2="306" stroke="#cdd9e6" stroke-width="1.5"/>
+<text x="0" y="358" font-size="30" font-weight="700" fill="#041e42" text-anchor="start" letter-spacing="1.2">UNITED STATES</text>
+<text x="0" y="400" font-size="27" font-weight="400" fill="#5b6672" text-anchor="start">Insure and retrain workers displaced by AI?</text>
+<text x="630" y="380" font-size="32" font-weight="600" fill="#041e42" text-anchor="start">Worker Protection</text>
+<text x="1110" y="361" font-size="32" font-weight="600" fill="#1f4e79" text-anchor="start">Growth and</text>
+<text x="1110" y="399" font-size="32" font-weight="600" fill="#1f4e79" text-anchor="start">Fiscal Restraint</text>
+<line x1="0" y1="434" x2="1560" y2="434" stroke="#cdd9e6" stroke-width="1.5"/>
+<text x="0" y="486" font-size="30" font-weight="700" fill="#041e42" text-anchor="start" letter-spacing="1.2">IRELAND</text>
+<text x="0" y="528" font-size="27" font-weight="400" fill="#5b6672" text-anchor="start">Back a 600 MW AI data-center campus?</text>
+<text x="630" y="508" font-size="32" font-weight="600" fill="#041e42" text-anchor="start">Growth and Investment</text>
+<text x="1110" y="508" font-size="32" font-weight="600" fill="#1f4e79" text-anchor="start">Climate and Grid Stability</text>
+</svg>

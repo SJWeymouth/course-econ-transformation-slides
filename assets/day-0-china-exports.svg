@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="600" viewBox="0 0 1400 600" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">China's exports of manufactured goods, 1995 to 2025</title>
+<desc id="desc">An area chart in trillions of dollars: 0.13 in 1995, 0.24 in 2001 when China joined the WTO, 1.4 in 2010, and 3.4 in 2025, highlighted.</desc>
+<rect width="1400" height="600" fill="#ffffff"/>
+<text x="70.0" y="40.0" font-size="28" font-weight="600" fill="#1f4e79" text-anchor="start" letter-spacing="1.2">CHINA'S MANUFACTURED EXPORTS, TRILLIONS OF DOLLARS</text>
+<line x1="70" y1="530.0" x2="1250" y2="530.0" stroke="#cdd9e6" stroke-width="2"/>
+<text x="56.0" y="541.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="end" >0</text>
+<line x1="70" y1="420.0" x2="1250" y2="420.0" stroke="#cdd9e6" stroke-width="2"/>
+<text x="56.0" y="431.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="end" >1</text>
+<line x1="70" y1="310.0" x2="1250" y2="310.0" stroke="#cdd9e6" stroke-width="2"/>
+<text x="56.0" y="321.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="end" >2</text>
+<line x1="70" y1="200.0" x2="1250" y2="200.0" stroke="#cdd9e6" stroke-width="2"/>
+<text x="56.0" y="211.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="end" >3</text>
+<line x1="70" y1="90.0" x2="1250" y2="90.0" stroke="#cdd9e6" stroke-width="2"/>
+<text x="56.0" y="101.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="end" >4</text>
+<line x1="70" y1="530" x2="1250" y2="530" stroke="#5b6672" stroke-width="2"/>
+<line x1="70.0" y1="530" x2="70.0" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="70.0" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >1995</text>
+<line x1="266.7" y1="530" x2="266.7" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="266.7" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >2000</text>
+<line x1="463.3" y1="530" x2="463.3" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="463.3" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >2005</text>
+<line x1="660.0" y1="530" x2="660.0" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="660.0" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >2010</text>
+<line x1="856.7" y1="530" x2="856.7" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="856.7" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >2015</text>
+<line x1="1053.3" y1="530" x2="1053.3" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="1053.3" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >2020</text>
+<line x1="1250.0" y1="530" x2="1250.0" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="1250.0" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >2025</text>
+<line x1="306.0" y1="530" x2="306.0" y2="288.0" stroke="#5b6672" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="294.0" y="246.0" font-size="26" font-weight="400" fill="#5b6672" text-anchor="start" >Joins the WTO,</text>
+<text x="294.0" y="278.0" font-size="26" font-weight="400" fill="#5b6672" text-anchor="start" >December 2001</text>
+<polygon points="70.0,530 70.0,516.2 109.3,516.0 148.7,512.9 188.0,512.3 227.3,511.1 266.7,505.8 306.0,504.1 345.3,497.8 384.7,486.3 424.0,470.3 463.3,453.0 502.7,431.5 542.0,405.0 581.3,383.5 620.7,406.3 660.0,367.6 699.3,335.1 738.7,318.2 778.0,301.5 817.3,287.8 856.7,294.2 896.0,313.8 935.3,297.2 974.7,275.0 1014.0,274.7 1053.3,263.5 1092.7,189.1 1132.0,168.8 1171.3,188.5 1210.7,171.4 1250.0,154.3 1250.0,530" fill="#041e42" fill-opacity="0.14" stroke="none"/>
+<polyline points="70.0,516.2 109.3,516.0 148.7,512.9 188.0,512.3 227.3,511.1 266.7,505.8 306.0,504.1 345.3,497.8 384.7,486.3 424.0,470.3 463.3,453.0 502.7,431.5 542.0,405.0 581.3,383.5 620.7,406.3 660.0,367.6 699.3,335.1 738.7,318.2 778.0,301.5 817.3,287.8 856.7,294.2 896.0,313.8 935.3,297.2 974.7,275.0 1014.0,274.7 1053.3,263.5 1092.7,189.1 1132.0,168.8 1171.3,188.5 1210.7,171.4 1250.0,154.3" fill="none" stroke="#041e42" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="306.0" cy="504.1" r="9" fill="#041e42"/>
+<text x="290.0" y="488.1" font-size="30" font-weight="400" fill="#5b6672" text-anchor="end" >0.24</text>
+<circle cx="660.0" cy="367.6" r="9" fill="#041e42"/>
+<text x="678.0" y="403.6" font-size="30" font-weight="400" fill="#5b6672" text-anchor="start" >1.5</text>
+<circle cx="1250.0" cy="154.3" r="11" fill="#8a7a5c"/>
+<text x="1272.0" y="165.3" font-size="34" font-weight="700" fill="#8a7a5c" text-anchor="start" >3.4</text>
+</svg>

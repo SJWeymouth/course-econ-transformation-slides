@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="430" viewBox="0 0 1500 430" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Milestones in the AI 2027 scenario, mid-2025 to late 2027</title>
+<desc id="desc">Timeline of six milestones: mid 2025, stumbling agents, useful but unreliable; early 2026, coding automation, AI speeds AI research 1.5 times; late 2026, AI takes some jobs; March 2027, superhuman coder, which codes like the best engineer, but faster; September 2027, superhuman AI researcher, which does the job of the best AI researcher; late 2027, race or slowdown, two endings. A marker labeled today sits between late 2026 and March 2027; the milestones after it are highlighted.</desc>
+<rect width="1500" height="430" fill="#ffffff"/>
+<line x1="30" y1="140" x2="1470" y2="140" stroke="#5b6672" stroke-width="5"/>
+<line x1="750.0" y1="48" x2="750.0" y2="415" stroke="#8a7a5c" stroke-width="5" stroke-dasharray="12 9"/>
+<text x="750.0" y="36" font-size="30" font-weight="700" fill="#8a7a5c" text-anchor="middle" letter-spacing="2">TODAY</text>
+<circle cx="140.0" cy="140" r="20" fill="#041e42"/>
+<text x="140.0" y="98" font-size="38" font-weight="700" fill="#041e42" text-anchor="middle">Mid 2025</text>
+<text x="140.0" y="220" font-size="34" font-weight="700" fill="#041e42" text-anchor="middle">Stumbling</text>
+<text x="140.0" y="262" font-size="34" font-weight="700" fill="#041e42" text-anchor="middle">agents</text>
+<text x="140.0" y="308" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">useful but</text>
+<text x="140.0" y="344" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">unreliable</text>
+<circle cx="384.0" cy="140" r="20" fill="#041e42"/>
+<text x="384.0" y="98" font-size="38" font-weight="700" fill="#041e42" text-anchor="middle">Early 2026</text>
+<text x="384.0" y="220" font-size="34" font-weight="700" fill="#041e42" text-anchor="middle">Coding</text>
+<text x="384.0" y="262" font-size="34" font-weight="700" fill="#041e42" text-anchor="middle">automation</text>
+<text x="384.0" y="308" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">AI speeds AI</text>
+<text x="384.0" y="344" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">research 1.5×</text>
+<circle cx="628.0" cy="140" r="20" fill="#041e42"/>
+<text x="628.0" y="98" font-size="38" font-weight="700" fill="#041e42" text-anchor="middle">Late 2026</text>
+<text x="628.0" y="220" font-size="34" font-weight="700" fill="#041e42" text-anchor="middle">AI takes</text>
+<text x="628.0" y="262" font-size="34" font-weight="700" fill="#041e42" text-anchor="middle">some jobs</text>
+<circle cx="872.0" cy="140" r="20" fill="#8a7a5c"/>
+<text x="872.0" y="98" font-size="38" font-weight="700" fill="#8a7a5c" text-anchor="middle">Mar 2027</text>
+<text x="872.0" y="220" font-size="34" font-weight="700" fill="#8a7a5c" text-anchor="middle">Superhuman</text>
+<text x="872.0" y="262" font-size="34" font-weight="700" fill="#8a7a5c" text-anchor="middle">coder</text>
+<text x="872.0" y="308" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">codes like the</text>
+<text x="872.0" y="344" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">best engineer,</text>
+<text x="872.0" y="380" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">but faster</text>
+<circle cx="1116.0" cy="140" r="20" fill="#8a7a5c"/>
+<text x="1116.0" y="98" font-size="38" font-weight="700" fill="#8a7a5c" text-anchor="middle">Sep 2027</text>
+<text x="1116.0" y="220" font-size="34" font-weight="700" fill="#8a7a5c" text-anchor="middle">Superhuman</text>
+<text x="1116.0" y="262" font-size="34" font-weight="700" fill="#8a7a5c" text-anchor="middle">AI researcher</text>
+<text x="1116.0" y="308" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">does the job of</text>
+<text x="1116.0" y="344" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">the best AI</text>
+<text x="1116.0" y="380" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">researcher</text>
+<circle cx="1360.0" cy="140" r="20" fill="#8a7a5c"/>
+<text x="1360.0" y="98" font-size="38" font-weight="700" fill="#8a7a5c" text-anchor="middle">Late 2027</text>
+<text x="1360.0" y="220" font-size="34" font-weight="700" fill="#8a7a5c" text-anchor="middle">Race or</text>
+<text x="1360.0" y="262" font-size="34" font-weight="700" fill="#8a7a5c" text-anchor="middle">slowdown</text>
+<text x="1360.0" y="308" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle">two endings</text>
+</svg>

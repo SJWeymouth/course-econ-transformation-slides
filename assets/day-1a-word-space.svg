@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">A conceptual map of word vectors</title>
+<desc id="desc">Words drawn as points on a plane. Cat, kitten, dog, and pet sit close together. An arrow runs from man to woman, and a parallel arrow of the same length runs from king to queen. An arrow runs from Germany to Berlin, and a parallel arrow runs from France to Paris.</desc>
+<rect width="760" height="540" fill="#ffffff"/>
+<rect x="1.5" y="1.5" width="757" height="537" rx="10" fill="#f8fafc" stroke="#cfd8e3" stroke-width="2"/>
+<circle cx="120" cy="120" r="9" fill="#1f4e79"/>
+<text x="136" y="130" font-size="30" font-weight="600" fill="#1f4e79" text-anchor="start">cat</text>
+<circle cx="205" cy="70" r="9" fill="#1f4e79"/>
+<text x="221" y="80" font-size="30" font-weight="600" fill="#1f4e79" text-anchor="start">kitten</text>
+<circle cx="215" cy="165" r="9" fill="#1f4e79"/>
+<text x="231" y="175" font-size="30" font-weight="600" fill="#1f4e79" text-anchor="start">dog</text>
+<circle cx="95" cy="200" r="9" fill="#1f4e79"/>
+<text x="111" y="210" font-size="30" font-weight="600" fill="#1f4e79" text-anchor="start">pet</text>
+<line x1="445.6" y1="146.3" x2="569.8" y2="117.1" stroke="#041e42" stroke-width="3.5"/>
+<polygon points="584.4,113.7 572.2,127.3 567.4,106.9" fill="#041e42"/>
+<circle cx="430" cy="150" r="9" fill="#041e42"/>
+<text x="414" y="160" font-size="30" font-weight="600" fill="#041e42" text-anchor="end">man</text>
+<circle cx="600" cy="110" r="9" fill="#041e42"/>
+<text x="616" y="120" font-size="30" font-weight="600" fill="#041e42" text-anchor="start">woman</text>
+<line x1="445.6" y1="66.3" x2="569.8" y2="37.1" stroke="#041e42" stroke-width="3.5"/>
+<polygon points="584.4,33.7 572.2,47.3 567.4,26.9" fill="#041e42"/>
+<circle cx="430" cy="70" r="9" fill="#041e42"/>
+<text x="414" y="80" font-size="30" font-weight="600" fill="#041e42" text-anchor="end">king</text>
+<circle cx="600" cy="30" r="9" fill="#041e42"/>
+<text x="616" y="40" font-size="30" font-weight="600" fill="#041e42" text-anchor="start">queen</text>
+<line x1="263.3" y1="391.1" x2="374.2" y2="317.2" stroke="#8a7a5c" stroke-width="3.5"/>
+<polygon points="386.7,308.9 380.0,325.9 368.4,308.5" fill="#8a7a5c"/>
+<circle cx="250" cy="400" r="9" fill="#8a7a5c"/>
+<text x="234" y="410" font-size="30" font-weight="600" fill="#8a7a5c" text-anchor="end">Germany</text>
+<circle cx="400" cy="300" r="9" fill="#8a7a5c"/>
+<text x="416" y="310" font-size="30" font-weight="600" fill="#8a7a5c" text-anchor="start">Berlin</text>
+<line x1="463.3" y1="461.1" x2="574.2" y2="387.2" stroke="#8a7a5c" stroke-width="3.5"/>
+<polygon points="586.7,378.9 580.0,395.9 568.4,378.5" fill="#8a7a5c"/>
+<circle cx="450" cy="470" r="9" fill="#8a7a5c"/>
+<text x="434" y="480" font-size="30" font-weight="600" fill="#8a7a5c" text-anchor="end">France</text>
+<circle cx="600" cy="370" r="9" fill="#8a7a5c"/>
+<text x="616" y="380" font-size="30" font-weight="600" fill="#8a7a5c" text-anchor="start">Paris</text>
+<text x="20" y="522" font-size="22" font-weight="400" fill="#5b6672" text-anchor="start">Two dimensions drawn in place of 300</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="763" viewBox="0 0 1500 763" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">The course's journey, from the technology outward</title>
+<desc id="desc">Four nested ovals. At the center, shaded gold: ai and related technologies. Around it: business applications. Around that: social and political reactions. Outermost: domestic and global governance approaches.</desc>
+<rect width="1500" height="763" fill="#ffffff"/>
+<ellipse cx="750" cy="412" rx="740" ry="345" fill="#eef2f7" stroke="none" stroke-width="0"/>
+<ellipse cx="750" cy="412" rx="560" ry="268" fill="#dde5ef" stroke="#ffffff" stroke-width="4"/>
+<ellipse cx="750" cy="412" rx="390" ry="196" fill="#c9d6e4" stroke="#ffffff" stroke-width="4"/>
+<ellipse cx="750" cy="412" rx="215" ry="122" fill="#efdfa9" stroke="#ffffff" stroke-width="4"/>
+<text x="750" y="117" font-size="34" font-weight="600" fill="#041e42" text-anchor="middle">Domestic and global governance approaches</text>
+<text x="750" y="194" font-size="34" font-weight="600" fill="#041e42" text-anchor="middle">Social and political reactions</text>
+<text x="750" y="266" font-size="34" font-weight="600" fill="#041e42" text-anchor="middle">Business applications</text>
+<text x="750" y="404" font-size="38" font-weight="700" fill="#041e42" text-anchor="middle">AI and related</text>
+<text x="750" y="448" font-size="38" font-weight="700" fill="#041e42" text-anchor="middle">technologies</text>
+</svg>

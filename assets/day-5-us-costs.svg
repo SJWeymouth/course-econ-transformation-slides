@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="538" viewBox="0 0 1400 538" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">The cost of AI wage insurance against money already offered, in billions of dollars</title>
+<desc id="desc">Bars in billions of dollars. Each year: wage insurance would cost 25 at 4 percent unemployment and 50 at 8 percent, by the Brookings estimate. Once: the Treasury advance in Senator Kelly's bill, 30; the Labor Department's retraining grants of June 2026, 0.05, or $50 million.</desc>
+<rect width="1400" height="538" fill="#ffffff"/>
+<text x="0" y="36" font-size="26" font-weight="600" fill="#1f4e79" text-anchor="start" letter-spacing="1.2">BILLIONS OF DOLLARS</text>
+<text x="0" y="96" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="start" letter-spacing="1.5">EACH YEAR</text>
+<text x="578" y="129.0" font-size="29" font-weight="400" fill="#041e42" text-anchor="end">Wage insurance at 4 percent</text>
+<text x="578" y="163.0" font-size="29" font-weight="400" fill="#041e42" text-anchor="end">unemployment (Brookings)</text>
+<line x1="600" y1="101" x2="600" y2="195" stroke="#9aa5b1" stroke-width="2"/>
+<rect x="600" y="114" width="285.0" height="44" fill="#041e42"/>
+<text x="899.0" y="146.0" font-size="29" font-weight="700" fill="#041e42" text-anchor="start">$25 billion</text>
+<text x="578" y="223.0" font-size="29" font-weight="400" fill="#041e42" text-anchor="end">Wage insurance at 8 percent</text>
+<text x="578" y="257.0" font-size="29" font-weight="400" fill="#041e42" text-anchor="end">unemployment (Brookings)</text>
+<line x1="600" y1="195" x2="600" y2="289" stroke="#9aa5b1" stroke-width="2"/>
+<rect x="600" y="208" width="570.0" height="44" fill="#041e42"/>
+<text x="1184.0" y="240.0" font-size="29" font-weight="700" fill="#041e42" text-anchor="start">$50 billion</text>
+<text x="0" y="328" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="start" letter-spacing="1.5">ONCE</text>
+<text x="578" y="361.0" font-size="29" font-weight="400" fill="#041e42" text-anchor="end">Treasury advance in</text>
+<text x="578" y="395.0" font-size="29" font-weight="400" fill="#041e42" text-anchor="end">Senator Kelly's bill</text>
+<line x1="600" y1="333" x2="600" y2="427" stroke="#9aa5b1" stroke-width="2"/>
+<rect x="600" y="346" width="342.0" height="44" fill="#9aa5b1"/>
+<text x="956.0" y="378.0" font-size="29" font-weight="700" fill="#5b6672" text-anchor="start">$30 billion</text>
+<text x="578" y="455.0" font-size="29" font-weight="400" fill="#041e42" text-anchor="end">Labor Department retraining</text>
+<text x="578" y="489.0" font-size="29" font-weight="400" fill="#041e42" text-anchor="end">grants, June 2026</text>
+<line x1="600" y1="427" x2="600" y2="521" stroke="#9aa5b1" stroke-width="2"/>
+<rect x="600" y="440" width="4.0" height="44" fill="#9aa5b1"/>
+<text x="618.0" y="472.0" font-size="29" font-weight="700" fill="#5b6672" text-anchor="start">$50 million</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="470" viewBox="0 0 1400 470" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Sources of U.S. federal revenue, fiscal 2026</title>
+<desc id="desc">Horizontal bars of the share of U.S. federal revenue in fiscal 2026, in percent. Individual income taxes: 52.7; Payroll taxes: 33.5; Corporate income taxes: 7.1, highlighted; Customs duties: 3.2; Other: 3.5.</desc>
+<rect width="1400" height="470" fill="#ffffff"/>
+<text x="0" y="40" font-size="28" font-weight="600" letter-spacing="1.2" fill="#1f4e79" text-anchor="start">SHARE OF U.S. FEDERAL REVENUE, FISCAL 2026, PERCENT</text>
+<text x="360" y="119.0" font-size="30" font-weight="400" fill="#041e42" text-anchor="end">Individual income taxes</text>
+<rect x="380" y="80" width="790.5" height="56" fill="#041e42"/>
+<text x="1184.5" y="119.0" font-size="32" font-weight="700" fill="#041e42" text-anchor="start">52.7</text>
+<text x="360" y="201.0" font-size="30" font-weight="400" fill="#041e42" text-anchor="end">Payroll taxes</text>
+<rect x="380" y="162" width="502.5" height="56" fill="#041e42"/>
+<text x="896.5" y="201.0" font-size="32" font-weight="700" fill="#041e42" text-anchor="start">33.5</text>
+<text x="360" y="283.0" font-size="30" font-weight="700" fill="#8a7a5c" text-anchor="end">Corporate income taxes</text>
+<rect x="380" y="244" width="106.5" height="56" fill="#8a7a5c"/>
+<text x="500.5" y="283.0" font-size="32" font-weight="700" fill="#8a7a5c" text-anchor="start">7.1</text>
+<text x="360" y="365.0" font-size="30" font-weight="400" fill="#041e42" text-anchor="end">Customs duties</text>
+<rect x="380" y="326" width="48.0" height="56" fill="#041e42"/>
+<text x="442.0" y="365.0" font-size="32" font-weight="700" fill="#041e42" text-anchor="start">3.2</text>
+<text x="360" y="447.0" font-size="30" font-weight="400" fill="#041e42" text-anchor="end">Other</text>
+<rect x="380" y="408" width="52.5" height="56" fill="#041e42"/>
+<text x="446.5" y="447.0" font-size="32" font-weight="700" fill="#041e42" text-anchor="start">3.5</text>
+<line x1="380" y1="70" x2="380" y2="474" stroke="#9aa5b1" stroke-width="2"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="450" viewBox="0 0 1500 450" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">A faster drafting step inside an unchanged ten-day process</title>
+<desc id="desc">An illustrative timeline in working days. Before AI: drafting a sales proposal takes 2 hours, then pricing 2 days, legal review 4 days, approval 2 days, and follow-up 2 days, for 10 days and 2 hours in all. With AI: drafting takes 20 minutes, highlighted, and the other steps are unchanged, for 10 days and 20 minutes in all.</desc>
+<rect width="1500" height="450" fill="#ffffff"/>
+<text x="0" y="40" font-size="28" font-weight="600" letter-spacing="1.2" fill="#1f4e79">EXAMPLE: A SALES PROPOSAL, IN WORKING DAYS</text>
+<text x="178" y="181.0" font-size="32" font-weight="700" fill="#041e42" text-anchor="end">Before AI</text>
+<rect x="200" y="124" width="23.7" height="92" fill="#8a7a5c"/>
+<line x1="211.8" y1="118" x2="211.8" y2="98" stroke="#8a7a5c" stroke-width="3"/>
+<text x="200" y="90" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="start">Drafting: 2 hours</text>
+<rect x="226.7" y="124" width="186.3" height="92" fill="#cdd9e6"/>
+<text x="321.3" y="164" font-size="28" font-weight="700" fill="#041e42" text-anchor="middle">Pricing</text>
+<text x="321.3" y="200" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">2 days</text>
+<rect x="415.9" y="124" width="375.5" height="92" fill="#cdd9e6"/>
+<text x="605.2" y="164" font-size="28" font-weight="700" fill="#041e42" text-anchor="middle">Legal review</text>
+<text x="605.2" y="200" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">4 days</text>
+<rect x="794.5" y="124" width="186.3" height="92" fill="#cdd9e6"/>
+<text x="889.1" y="164" font-size="28" font-weight="700" fill="#041e42" text-anchor="middle">Approval</text>
+<text x="889.1" y="200" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">2 days</text>
+<rect x="983.7" y="124" width="186.3" height="92" fill="#cdd9e6"/>
+<text x="1078.4" y="164" font-size="28" font-weight="700" fill="#041e42" text-anchor="middle">Follow-up</text>
+<text x="1078.4" y="200" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">2 days</text>
+<text x="1191.0" y="181.0" font-size="30" font-weight="700" fill="#041e42" text-anchor="start">10 days, 2 hours</text>
+<text x="178" y="371.0" font-size="32" font-weight="700" fill="#041e42" text-anchor="end">With AI</text>
+<rect x="200" y="314" width="3.9" height="92" fill="#8a7a5c"/>
+<line x1="202.0" y1="308" x2="202.0" y2="288" stroke="#8a7a5c" stroke-width="3"/>
+<text x="200" y="280" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="start">Drafting: 20 minutes</text>
+<rect x="206.9" y="314" width="186.3" height="92" fill="#cdd9e6"/>
+<text x="301.6" y="354" font-size="28" font-weight="700" fill="#041e42" text-anchor="middle">Pricing</text>
+<text x="301.6" y="390" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">2 days</text>
+<rect x="396.2" y="314" width="375.5" height="92" fill="#cdd9e6"/>
+<text x="585.5" y="354" font-size="28" font-weight="700" fill="#041e42" text-anchor="middle">Legal review</text>
+<text x="585.5" y="390" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">4 days</text>
+<rect x="774.7" y="314" width="186.3" height="92" fill="#cdd9e6"/>
+<text x="869.4" y="354" font-size="28" font-weight="700" fill="#041e42" text-anchor="middle">Approval</text>
+<text x="869.4" y="390" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">2 days</text>
+<rect x="964.0" y="314" width="186.3" height="92" fill="#cdd9e6"/>
+<text x="1058.7" y="354" font-size="28" font-weight="700" fill="#041e42" text-anchor="middle">Follow-up</text>
+<text x="1058.7" y="390" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">2 days</text>
+<text x="1171.2845528455284" y="371.0" font-size="30" font-weight="700" fill="#041e42" text-anchor="start">10 days, 20 minutes</text>
+</svg>

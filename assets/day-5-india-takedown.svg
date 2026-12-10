@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="442" viewBox="0 0 1400 442" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Hours a platform in India has to remove content, before and since February 20, 2026</title>
+<desc id="desc">Bars in hours. After a court or government order: 36 hours before February 20, 2026, and 3 hours since. After a complaint about intimate images or impersonation: 24 hours before, and 2 hours since.</desc>
+<rect width="1400" height="442" fill="#ffffff"/>
+<text x="0" y="36" font-size="26" font-weight="600" fill="#1f4e79" text-anchor="start" letter-spacing="1.2">HOURS TO REMOVE CONTENT</text>
+<text x="0" y="96" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="start" letter-spacing="1.5">COURT OR GOVERNMENT ORDER</text>
+<text x="438" y="146.0" font-size="29" font-weight="400" fill="#041e42" text-anchor="end">Before February 20, 2026</text>
+<line x1="460" y1="101" x2="460" y2="171" stroke="#9aa5b1" stroke-width="2"/>
+<rect x="460" y="114" width="710.0" height="44" fill="#cdd9e6"/>
+<text x="1184.0" y="146.0" font-size="29" font-weight="700" fill="#5b6672" text-anchor="start">36 hours</text>
+<text x="438" y="216.0" font-size="29" font-weight="400" fill="#041e42" text-anchor="end">Since February 20, 2026</text>
+<line x1="460" y1="171" x2="460" y2="241" stroke="#9aa5b1" stroke-width="2"/>
+<rect x="460" y="184" width="59.2" height="44" fill="#041e42"/>
+<text x="533.2" y="216.0" font-size="29" font-weight="700" fill="#041e42" text-anchor="start">3 hours</text>
+<text x="0" y="280" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="start" letter-spacing="1.5">COMPLAINT ABOUT INTIMATE IMAGES OR IMPERSONATION</text>
+<text x="438" y="330.0" font-size="29" font-weight="400" fill="#041e42" text-anchor="end">Before February 20, 2026</text>
+<line x1="460" y1="285" x2="460" y2="355" stroke="#9aa5b1" stroke-width="2"/>
+<rect x="460" y="298" width="473.3" height="44" fill="#cdd9e6"/>
+<text x="947.3" y="330.0" font-size="29" font-weight="700" fill="#5b6672" text-anchor="start">24 hours</text>
+<text x="438" y="400.0" font-size="29" font-weight="400" fill="#041e42" text-anchor="end">Since February 20, 2026</text>
+<line x1="460" y1="355" x2="460" y2="425" stroke="#9aa5b1" stroke-width="2"/>
+<rect x="460" y="368" width="39.4" height="44" fill="#041e42"/>
+<text x="513.4" y="400.0" font-size="29" font-weight="700" fill="#041e42" text-anchor="start">2 hours</text>
+</svg>

@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1512" height="610" viewBox="0 0 1512 610" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Training and inference in a neural network</title>
+<desc id="desc">Two rows. Training: a large number of images pass forward through a network, the output dog is compared with the label human face, and the error passes backward into the network. Inference: a smaller, varied set of images passes forward through the trained network, which outputs human face.</desc>
+<rect width="1512" height="610" fill="#ffffff"/>
+<text x="20" y="46" font-size="40" font-weight="700" fill="#041e42" text-anchor="start">Training</text>
+<rect x="120" y="85" width="170" height="140" rx="6" fill="#ffffff" stroke="#5b6672" stroke-width="2"/>
+<rect x="104" y="98" width="170" height="140" rx="6" fill="#ffffff" stroke="#5b6672" stroke-width="2"/>
+<rect x="88" y="111" width="170" height="140" rx="6" fill="#ffffff" stroke="#5b6672" stroke-width="2"/>
+<rect x="72" y="124" width="170" height="140" rx="6" fill="#ffffff" stroke="#5b6672" stroke-width="2"/>
+<rect x="56" y="137" width="170" height="140" rx="6" fill="#ffffff" stroke="#5b6672" stroke-width="2"/>
+<rect x="40" y="150" width="170" height="140" rx="6" fill="#ffffff" stroke="#5b6672" stroke-width="2"/>
+<circle cx="125.0" cy="220.0" r="38" fill="#eef3f9" stroke="#1f4e79" stroke-width="3"/>
+<circle cx="112.0" cy="211.0" r="4.5" fill="#1f4e79"/><circle cx="138.0" cy="211.0" r="4.5" fill="#1f4e79"/>
+<path d="M108.0 229.0 Q125.0 247.0 142.0 229.0" fill="none" stroke="#1f4e79" stroke-width="3" stroke-linecap="round"/>
+<text x="262" y="282" font-size="30" font-weight="400" fill="#5b6672" text-anchor="start">Large N</text>
+<line x1="318.0" y1="185.0" x2="512.0" y2="185.0" stroke="#5b6672" stroke-width="4"/>
+<polygon points="528.0,185.0 512.0,196.2 512.0,173.8" fill="#5b6672"/>
+<line x1="560" y1="81" x2="690" y2="107" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="81" x2="690" y2="159" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="81" x2="690" y2="211" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="81" x2="690" y2="263" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="133" x2="690" y2="107" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="133" x2="690" y2="159" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="133" x2="690" y2="211" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="133" x2="690" y2="263" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="185" x2="690" y2="107" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="185" x2="690" y2="159" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="185" x2="690" y2="211" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="185" x2="690" y2="263" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="237" x2="690" y2="107" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="237" x2="690" y2="159" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="237" x2="690" y2="211" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="237" x2="690" y2="263" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="289" x2="690" y2="107" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="289" x2="690" y2="159" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="289" x2="690" y2="211" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="289" x2="690" y2="263" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="107" x2="820" y2="133" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="107" x2="820" y2="185" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="107" x2="820" y2="237" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="159" x2="820" y2="133" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="159" x2="820" y2="185" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="159" x2="820" y2="237" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="211" x2="820" y2="133" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="211" x2="820" y2="185" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="211" x2="820" y2="237" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="263" x2="820" y2="133" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="263" x2="820" y2="185" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="263" x2="820" y2="237" stroke="#aab6c4" stroke-width="1.6"/>
+<circle cx="560" cy="81" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="560" cy="133" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="560" cy="185" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="560" cy="237" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="560" cy="289" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="690" cy="107" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="690" cy="159" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="690" cy="211" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="690" cy="263" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="820" cy="133" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="820" cy="185" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="820" cy="237" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<line x1="852.0" y1="133.0" x2="996.0" y2="133.0" stroke="#5b6672" stroke-width="4"/>
+<polygon points="1012.0,133.0 996.0,144.2 996.0,121.8" fill="#5b6672"/>
+<text x="932" y="117" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">forward</text>
+<text x="1030" y="144" font-size="34" font-weight="700" fill="#8a7a5c" text-anchor="start">“dog”</text>
+<text x="1185" y="144" font-size="34" font-weight="600" fill="#5b6672" text-anchor="middle">=?</text>
+<rect x="1266" y="86" width="226" height="62" rx="6" fill="#ffffff" stroke="#041e42" stroke-width="2.5"/>
+<rect x="1258" y="93" width="226" height="62" rx="6" fill="#ffffff" stroke="#041e42" stroke-width="2.5"/>
+<rect x="1250" y="100" width="226" height="62" rx="6" fill="#ffffff" stroke="#041e42" stroke-width="2.5"/>
+<text x="1363" y="143" font-size="31" font-weight="700" fill="#041e42" text-anchor="middle">“human face”</text>
+<text x="1371" y="69" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">labels</text>
+<line x1="1185.0" y1="161.0" x2="1185.0" y2="197.0" stroke="#8a7a5c" stroke-width="4"/>
+<polygon points="1185.0,213.0 1173.8,197.0 1196.2,197.0" fill="#8a7a5c"/>
+<text x="1185" y="248" font-size="30" font-weight="700" fill="#8a7a5c" text-anchor="middle">error</text>
+<line x1="1132.0" y1="237.0" x2="868.0" y2="237.0" stroke="#8a7a5c" stroke-width="4"/>
+<polygon points="852.0,237.0 868.0,225.8 868.0,248.2" fill="#8a7a5c"/>
+<text x="992" y="275" font-size="28" font-weight="400" fill="#8a7a5c" text-anchor="middle">backward</text>
+<line x1="20" y1="320" x2="1492" y2="320" stroke="#e3e8ee" stroke-width="2"/>
+<text x="20" y="368" font-size="40" font-weight="700" fill="#041e42" text-anchor="start">Inference</text>
+<rect x="88" y="401" width="170" height="140" rx="6" fill="#ffffff" stroke="#5b6672" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="72" y="414" width="170" height="140" rx="6" fill="#ffffff" stroke="#5b6672" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="56" y="427" width="170" height="140" rx="6" fill="#ffffff" stroke="#5b6672" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="40" y="440" width="170" height="140" rx="6" fill="#ffffff" stroke="#5b6672" stroke-width="2"/>
+<circle cx="125.0" cy="510.0" r="38" fill="#eef3f9" stroke="#1f4e79" stroke-width="3"/>
+<circle cx="112.0" cy="501.0" r="4.5" fill="#1f4e79"/><circle cx="138.0" cy="501.0" r="4.5" fill="#1f4e79"/>
+<path d="M108.0 519.0 Q125.0 537.0 142.0 519.0" fill="none" stroke="#1f4e79" stroke-width="3" stroke-linecap="round"/>
+<text x="262" y="574" font-size="30" font-weight="400" fill="#5b6672" text-anchor="start">Smaller, varied N</text>
+<line x1="318.0" y1="490.0" x2="512.0" y2="490.0" stroke="#5b6672" stroke-width="4"/>
+<polygon points="528.0,490.0 512.0,501.2 512.0,478.8" fill="#5b6672"/>
+<line x1="560" y1="386" x2="690" y2="412" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="386" x2="690" y2="464" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="386" x2="690" y2="516" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="386" x2="690" y2="568" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="438" x2="690" y2="412" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="438" x2="690" y2="464" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="438" x2="690" y2="516" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="438" x2="690" y2="568" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="490" x2="690" y2="412" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="490" x2="690" y2="464" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="490" x2="690" y2="516" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="490" x2="690" y2="568" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="542" x2="690" y2="412" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="542" x2="690" y2="464" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="542" x2="690" y2="516" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="542" x2="690" y2="568" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="594" x2="690" y2="412" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="594" x2="690" y2="464" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="594" x2="690" y2="516" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="560" y1="594" x2="690" y2="568" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="412" x2="820" y2="438" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="412" x2="820" y2="490" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="412" x2="820" y2="542" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="464" x2="820" y2="438" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="464" x2="820" y2="490" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="464" x2="820" y2="542" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="516" x2="820" y2="438" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="516" x2="820" y2="490" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="516" x2="820" y2="542" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="568" x2="820" y2="438" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="568" x2="820" y2="490" stroke="#aab6c4" stroke-width="1.6"/>
+<line x1="690" y1="568" x2="820" y2="542" stroke="#aab6c4" stroke-width="1.6"/>
+<circle cx="560" cy="386" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="560" cy="438" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="560" cy="490" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="560" cy="542" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="560" cy="594" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="690" cy="412" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="690" cy="464" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="690" cy="516" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="690" cy="568" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="820" cy="438" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="820" cy="490" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<circle cx="820" cy="542" r="15" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<line x1="852.0" y1="490.0" x2="996.0" y2="490.0" stroke="#5b6672" stroke-width="4"/>
+<polygon points="1012.0,490.0 996.0,501.2 996.0,478.8" fill="#5b6672"/>
+<text x="932" y="474" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">forward</text>
+<text x="1030" y="502" font-size="34" font-weight="700" fill="#041e42" text-anchor="start">“human face”</text>
+</svg>

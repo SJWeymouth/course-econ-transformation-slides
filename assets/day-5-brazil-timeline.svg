@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="568" viewBox="0 0 1400 568" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Brazil's AI bill, December 2024 to February 2027</title>
+<desc id="desc">A timeline. December 2024: the Senate passes the AI bill, which follows the EU's approach. May 2025: the Chamber's special committee begins its work, with 31 meetings and 180 guests since. December 2025: the government sends its own bill, with a council of ministers. July 2026: a 25 percent U.S. tariff applies to most imports from Brazil. October 2026: President Lula is re-elected. November 2026: the rapporteur proposes a council to set AI policy. Highlighted, December 22, 2026: the current Congress ends its sessions, and the committee with it. February 1, 2027: a new Congress takes office, with the Liberal Party holding 121 of 513 seats.</desc>
+<rect width="1400" height="568" fill="#ffffff"/>
+<line x1="262" y1="30" x2="262" y2="486" stroke="#cdd9e6" stroke-width="4"/>
+<text x="236" y="42" font-size="30" font-weight="700" fill="#1f4e79" text-anchor="end">Dec. 2024</text>
+<circle cx="262" cy="32" r="8" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="292" y="42" font-size="30" font-weight="400" fill="#041e42" text-anchor="start">The Senate passes the AI bill, which follows the EU's approach</text>
+<text x="236" y="101" font-size="30" font-weight="700" fill="#1f4e79" text-anchor="end">May 2025</text>
+<circle cx="262" cy="91" r="8" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="292" y="101" font-size="30" font-weight="400" fill="#041e42" text-anchor="start">The Chamber's special committee begins its</text>
+<text x="292" y="138" font-size="30" font-weight="400" fill="#041e42" text-anchor="start">work: 31 meetings and 180 guests since</text>
+<text x="236" y="197" font-size="30" font-weight="700" fill="#1f4e79" text-anchor="end">Dec. 2025</text>
+<circle cx="262" cy="187" r="8" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="292" y="197" font-size="30" font-weight="400" fill="#041e42" text-anchor="start">The government sends its own bill, with a council of ministers</text>
+<text x="236" y="256" font-size="30" font-weight="700" fill="#1f4e79" text-anchor="end">July 2026</text>
+<circle cx="262" cy="246" r="8" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="292" y="256" font-size="30" font-weight="400" fill="#041e42" text-anchor="start">A 25 percent U.S. tariff applies to most imports from Brazil</text>
+<text x="236" y="315" font-size="30" font-weight="700" fill="#1f4e79" text-anchor="end">Oct. 2026</text>
+<circle cx="262" cy="305" r="8" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="292" y="315" font-size="30" font-weight="400" fill="#041e42" text-anchor="start">President Lula is re-elected</text>
+<text x="236" y="374" font-size="30" font-weight="700" fill="#1f4e79" text-anchor="end">Nov. 2026</text>
+<circle cx="262" cy="364" r="8" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="292" y="374" font-size="30" font-weight="400" fill="#041e42" text-anchor="start">The rapporteur proposes a council to set AI policy</text>
+<text x="236" y="433" font-size="30" font-weight="700" fill="#8a7a5c" text-anchor="end">Dec. 22, 2026</text>
+<circle cx="262" cy="423" r="11" fill="#8a7a5c" stroke="#8a7a5c" stroke-width="4"/>
+<text x="292" y="433" font-size="30" font-weight="700" fill="#8a7a5c" text-anchor="start">The current Congress ends its sessions, and the committee with it</text>
+<text x="236" y="492" font-size="30" font-weight="700" fill="#1f4e79" text-anchor="end">Feb. 1, 2027</text>
+<circle cx="262" cy="482" r="8" fill="#ffffff" stroke="#041e42" stroke-width="4"/>
+<text x="292" y="492" font-size="30" font-weight="400" fill="#041e42" text-anchor="start">A new Congress takes office, with the</text>
+<text x="292" y="529" font-size="30" font-weight="400" fill="#041e42" text-anchor="start">Liberal Party holding 121 of 513 seats</text>
+</svg>

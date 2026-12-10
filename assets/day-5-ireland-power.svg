@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="354" viewBox="0 0 1400 354" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Shares of Ireland's metered electricity, and the proposed campus at full load</title>
+<desc id="desc">Bars in percent of Ireland's metered electricity. Data centers: 5 in 2015 and 23 in 2025. Urban households: 18 in 2025. Highlighted: the proposed 600 MW campus, run at full load all year, would use about 16 percent of the 2025 total.</desc>
+<rect width="1400" height="354" fill="#ffffff"/>
+<text x="0" y="36" font-size="26" font-weight="600" fill="#1f4e79" text-anchor="start" letter-spacing="1.2">PERCENT OF IRELAND'S METERED ELECTRICITY, 2025</text>
+<text x="498" y="102.0" font-size="29" font-weight="400" fill="#041e42" text-anchor="end">Data centers, 2015</text>
+<line x1="520" y1="57" x2="520" y2="127" stroke="#9aa5b1" stroke-width="2"/>
+<rect x="520" y="70" width="130.0" height="44" fill="#cdd9e6"/>
+<text x="664.0" y="102.0" font-size="29" font-weight="700" fill="#5b6672" text-anchor="start">5%</text>
+<text x="498" y="172.0" font-size="29" font-weight="400" fill="#041e42" text-anchor="end">Data centers, 2025</text>
+<line x1="520" y1="127" x2="520" y2="197" stroke="#9aa5b1" stroke-width="2"/>
+<rect x="520" y="140" width="598.0" height="44" fill="#041e42"/>
+<text x="1132.0" y="172.0" font-size="29" font-weight="700" fill="#041e42" text-anchor="start">23%</text>
+<text x="498" y="242.0" font-size="29" font-weight="400" fill="#041e42" text-anchor="end">Urban households, 2025</text>
+<line x1="520" y1="197" x2="520" y2="267" stroke="#9aa5b1" stroke-width="2"/>
+<rect x="520" y="210" width="468.0" height="44" fill="#041e42"/>
+<text x="1002.0" y="242.0" font-size="29" font-weight="700" fill="#041e42" text-anchor="start">18%</text>
+<text x="498" y="312.0" font-size="29" font-weight="400" fill="#041e42" text-anchor="end">The 600 MW campus at full load</text>
+<line x1="520" y1="267" x2="520" y2="337" stroke="#9aa5b1" stroke-width="2"/>
+<rect x="520" y="280" width="416.0" height="44" fill="#8a7a5c"/>
+<text x="950.0" y="312.0" font-size="29" font-weight="700" fill="#8a7a5c" text-anchor="start">16%</text>
+</svg>

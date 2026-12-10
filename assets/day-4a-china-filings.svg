@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1400 560" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Generative AI services approved by China's Cyberspace Administration, cumulative</title>
+<desc id="desc">A line with points. Cumulative generative AI services approved for public use: 302 at the end of 2024, 748 at the end of 2025, 796 in February 2026, 868 in April, 988 in June, 1,112 in August, and, highlighted, 1,245 at the end of October 2026.</desc>
+<rect width="1400" height="560" fill="#ffffff"/>
+<text x="0" y="36" font-size="26" font-weight="600" letter-spacing="1.2" fill="#1f4e79">AI SERVICES APPROVED BY THE REGULATOR, CUMULATIVE</text>
+<line x1="90" y1="480.0" x2="1380" y2="480.0" stroke="#9aa5b1" stroke-width="2"/>
+<text x="76" y="490.0" font-size="26" font-weight="400" fill="#5b6672" text-anchor="end">0</text>
+<line x1="90" y1="374.3" x2="1380" y2="374.3" stroke="#e3e8ee" stroke-width="2"/>
+<text x="76" y="384.3" font-size="26" font-weight="400" fill="#5b6672" text-anchor="end">400</text>
+<line x1="90" y1="268.6" x2="1380" y2="268.6" stroke="#e3e8ee" stroke-width="2"/>
+<text x="76" y="278.6" font-size="26" font-weight="400" fill="#5b6672" text-anchor="end">800</text>
+<line x1="90" y1="162.9" x2="1380" y2="162.9" stroke="#e3e8ee" stroke-width="2"/>
+<text x="76" y="172.9" font-size="26" font-weight="400" fill="#5b6672" text-anchor="end">1,200</text>
+<text x="223.3" y="522" font-size="26" font-weight="400" fill="#5b6672" text-anchor="middle">2025</text>
+<line x1="223.3" y1="480" x2="223.3" y2="490" stroke="#9aa5b1" stroke-width="2"/>
+<text x="752.4" y="522" font-size="26" font-weight="400" fill="#5b6672" text-anchor="middle">2026</text>
+<line x1="752.4" y1="480" x2="752.4" y2="490" stroke="#9aa5b1" stroke-width="2"/>
+<polyline points="221.9,400.2 751.0,282.3 836.5,269.6 924.9,250.6 1013.3,218.9 1103.2,186.1 1191.6,151.0" fill="none" stroke="#041e42" stroke-width="5"/>
+<circle cx="221.9" cy="400.2" r="8" fill="#041e42"/>
+<text x="221.9" y="376.2" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">302</text>
+<circle cx="751.0" cy="282.3" r="8" fill="#041e42"/>
+<text x="751.0" y="258.3" font-size="28" font-weight="400" fill="#041e42" text-anchor="middle">748</text>
+<circle cx="836.5" cy="269.6" r="8" fill="#041e42"/>
+<circle cx="924.9" cy="250.6" r="8" fill="#041e42"/>
+<circle cx="1013.3" cy="218.9" r="8" fill="#041e42"/>
+<circle cx="1103.2" cy="186.1" r="8" fill="#041e42"/>
+<circle cx="1191.6" cy="151.0" r="11" fill="#8a7a5c"/>
+<text x="1191.6" y="127.0" font-size="32" font-weight="700" fill="#8a7a5c" text-anchor="middle">1,245</text>
+<text x="1211.6" y="197.0" font-size="24" font-weight="600" fill="#8a7a5c" text-anchor="start">Oct. 2026</text>
+</svg>

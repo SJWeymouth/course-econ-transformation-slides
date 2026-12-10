@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="852" viewBox="0 0 1600 852" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Rivalry and engagement between the United States and China on AI, 2026</title>
+<desc id="desc">A timeline with rivalry on the left and engagement on the right. May 2026: in Beijing, Trump and Xi meet, and the United States lets about ten Chinese firms buy Nvidia's H200 chips. July 2026: China and 28 other countries found their own AI organization in Shanghai. September 2026: Xi visits Washington, and the two governments open a dialogue on AI risks and a channel for AI incidents. November 2026, highlighted: Nvidia stops shipping licensed chips to China, and the United States requires licenses for chips bound for five more countries; after the leaders meet in Shenzhen, the U.S. Treasury Secretary says they agreed humans should make major military AI decisions.</desc>
+<rect width="1600" height="852" fill="#ffffff"/>
+<text x="682" y="44" font-size="30" font-weight="700" fill="#8a7a5c" text-anchor="end" letter-spacing="1.5">RIVALRY</text>
+<text x="918" y="44" font-size="30" font-weight="700" fill="#1f4e79" text-anchor="start" letter-spacing="1.5">ENGAGEMENT</text>
+<line x1="800" y1="74" x2="800" y2="846" stroke="#cdd9e6" stroke-width="4"/>
+<rect x="714" y="88.5" width="172" height="48" rx="24" fill="#041e42"/>
+<text x="800" y="123.5" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">May 2026</text>
+<line x1="888" y1="114.5" x2="904" y2="114.5" stroke="#cdd9e6" stroke-width="3"/>
+<text x="918" y="124.5" font-size="36" font-weight="400" fill="#041e42" text-anchor="start">In Beijing, Trump and Xi</text>
+<text x="918" y="169.5" font-size="36" font-weight="400" fill="#041e42" text-anchor="start">meet, and the United States</text>
+<text x="918" y="214.5" font-size="36" font-weight="400" fill="#041e42" text-anchor="start">lets about ten Chinese firms</text>
+<text x="918" y="259.5" font-size="36" font-weight="400" fill="#041e42" text-anchor="start">buy Nvidia’s H200 chips</text>
+<rect x="714" y="298.5" width="172" height="48" rx="24" fill="#041e42"/>
+<text x="800" y="333.5" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">July 2026</text>
+<line x1="712" y1="324.5" x2="696" y2="324.5" stroke="#cdd9e6" stroke-width="3"/>
+<text x="682" y="334.5" font-size="36" font-weight="400" fill="#041e42" text-anchor="end">China and 28 other</text>
+<text x="682" y="379.5" font-size="36" font-weight="400" fill="#041e42" text-anchor="end">countries found their own</text>
+<text x="682" y="424.5" font-size="36" font-weight="400" fill="#041e42" text-anchor="end">AI organization in Shanghai</text>
+<rect x="714" y="463.5" width="172" height="48" rx="24" fill="#041e42"/>
+<text x="800" y="498.5" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">Sept. 2026</text>
+<line x1="888" y1="489.5" x2="904" y2="489.5" stroke="#cdd9e6" stroke-width="3"/>
+<text x="918" y="499.5" font-size="36" font-weight="400" fill="#041e42" text-anchor="start">Xi visits Washington, and the two</text>
+<text x="918" y="544.5" font-size="36" font-weight="400" fill="#041e42" text-anchor="start">governments open a dialogue on AI</text>
+<text x="918" y="589.5" font-size="36" font-weight="400" fill="#041e42" text-anchor="start">risks and a channel for AI incidents</text>
+<rect x="714" y="628.5" width="172" height="48" rx="24" fill="#8a7a5c"/>
+<text x="800" y="663.5" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">Nov. 2026</text>
+<line x1="712" y1="654.5" x2="696" y2="654.5" stroke="#cdd9e6" stroke-width="3"/>
+<text x="682" y="664.5" font-size="36" font-weight="700" fill="#8a7a5c" text-anchor="end">Nvidia stops shipping licensed</text>
+<text x="682" y="709.5" font-size="36" font-weight="700" fill="#8a7a5c" text-anchor="end">chips to China, and the United</text>
+<text x="682" y="754.5" font-size="36" font-weight="700" fill="#8a7a5c" text-anchor="end">States requires licenses for chips</text>
+<text x="682" y="799.5" font-size="36" font-weight="700" fill="#8a7a5c" text-anchor="end">bound for five more countries</text>
+<line x1="888" y1="654.5" x2="904" y2="654.5" stroke="#cdd9e6" stroke-width="3"/>
+<text x="918" y="664.5" font-size="36" font-weight="700" fill="#8a7a5c" text-anchor="start">After the leaders meet in Shenzhen,</text>
+<text x="918" y="709.5" font-size="36" font-weight="700" fill="#8a7a5c" text-anchor="start">the U.S. Treasury Secretary says</text>
+<text x="918" y="754.5" font-size="36" font-weight="700" fill="#8a7a5c" text-anchor="start">they agreed humans should make</text>
+<text x="918" y="799.5" font-size="36" font-weight="700" fill="#8a7a5c" text-anchor="start">major military AI decisions</text>
+</svg>

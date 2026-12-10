@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640" viewBox="0 0 1600 640" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">How a watermark is written into text, read back with a key, and applied beyond the EU</title>
+<desc id="desc">Claude writes the sentence: The weather today is cold and grey. A light breeze is blowing through the trees, and the streets seem quiet. I think I'll stay home and read a novel with a cup of tea.</desc>
+<rect width="1600" height="640" fill="#ffffff"/>
+<text x="0" y="26" font-size="25" font-weight="700" fill="#1f4e79" text-anchor="start" letter-spacing="1.6">CLAUDE WRITES</text>
+<text x="0" y="74" font-size="35" fill="#041e42" xml:space="preserve"><tspan>The weather today is cold and </tspan><tspan>grey</tspan><tspan>. A </tspan><tspan>light</tspan><tspan> breeze is </tspan><tspan>blowing</tspan><tspan> through the trees,</tspan></text>
+<text x="0" y="120" font-size="35" fill="#041e42" xml:space="preserve"><tspan>and the streets seem </tspan><tspan>quiet</tspan><tspan>. I think I'll stay </tspan><tspan>home</tspan><tspan> and read a </tspan><tspan>novel</tspan><tspan> with a </tspan><tspan>cup</tspan><tspan> of tea.</tspan></text>
+<text x="0" y="330" font-size="54" font-weight="700" fill="#8a7a5c" text-anchor="start">Where is the watermark?</text>
+</svg>

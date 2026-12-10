@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="526" viewBox="0 0 1000 526" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Status of the 66 AI 2027 predictions tracked by the AI 2027 Tracker, December 1, 2026</title>
+<desc id="desc">A bar chart of predictions by status: confirmed 17; ahead 1; on track 7; behind 3; emerging 23; not yet testable 15. Emerging and not yet testable are highlighted.</desc>
+<rect width="1000" height="526" fill="#ffffff"/>
+<text x="0" y="40" font-size="28" font-weight="600" letter-spacing="1.2" fill="#1f4e79">NUMBER OF PREDICTIONS, DECEMBER 1, 2026</text>
+<text x="242" y="104.3" font-size="30" font-weight="400" fill="#041e42" text-anchor="end">Confirmed</text>
+<rect x="260" y="70" width="448.8" height="44" fill="#041e42"/>
+<text x="722.8" y="104.3" font-size="30" font-weight="400" fill="#5b6672" text-anchor="start">17</text>
+<text x="242" y="180.3" font-size="30" font-weight="400" fill="#041e42" text-anchor="end">Ahead</text>
+<rect x="260" y="146" width="26.4" height="44" fill="#041e42"/>
+<text x="300.4" y="180.3" font-size="30" font-weight="400" fill="#5b6672" text-anchor="start">1</text>
+<text x="242" y="256.3" font-size="30" font-weight="400" fill="#041e42" text-anchor="end">On Track</text>
+<rect x="260" y="222" width="184.8" height="44" fill="#041e42"/>
+<text x="458.8" y="256.3" font-size="30" font-weight="400" fill="#5b6672" text-anchor="start">7</text>
+<text x="242" y="332.3" font-size="30" font-weight="400" fill="#041e42" text-anchor="end">Behind</text>
+<rect x="260" y="298" width="79.2" height="44" fill="#041e42"/>
+<text x="353.2" y="332.3" font-size="30" font-weight="400" fill="#5b6672" text-anchor="start">3</text>
+<text x="242" y="408.3" font-size="30" font-weight="700" fill="#8a7a5c" text-anchor="end">Emerging</text>
+<rect x="260" y="374" width="607.2" height="44" fill="#8a7a5c"/>
+<text x="881.2" y="408.3" font-size="30" font-weight="700" fill="#8a7a5c" text-anchor="start">23</text>
+<text x="242" y="484.3" font-size="30" font-weight="700" fill="#8a7a5c" text-anchor="end">Not Yet Testable</text>
+<rect x="260" y="450" width="396.0" height="44" fill="#8a7a5c"/>
+<text x="670.0" y="484.3" font-size="30" font-weight="700" fill="#8a7a5c" text-anchor="start">15</text>
+</svg>

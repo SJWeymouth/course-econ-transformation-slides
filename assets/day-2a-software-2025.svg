@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="684" viewBox="0 0 1500 684" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Change in software firms' share prices, 2025</title>
+<desc id="desc">Two panels of horizontal bars on the same scale, change in share price from the end of 2024 to the end of 2025. Shares rose: Palantir +135; Cloudflare +83; MongoDB +80; Shopify +51; Snowflake +42; CrowdStrike +37; Zscaler +25; Guidewire +19; Rubrik +17; Oracle +17; Veeva +6; Palo Alto Networks +1 percent. Shares fell: HubSpot -42; Monday.com -37; Bill.com -36; GitLab -33; Atlassian -33; Asana -32; ServiceNow -28; Klaviyo -21; Adobe -21; Salesforce -21; Datadog -5; Toast -3 percent. Firms priced mainly per user are highlighted: HubSpot, Monday.com, GitLab, Atlassian, Asana, ServiceNow, Zscaler, Adobe, Salesforce, Veeva. The S&amp;P 500 fund rose 16 percent.</desc>
+<rect width="1500" height="684" fill="#ffffff"/>
+<rect x="0" y="6" width="26" height="26" fill="#8a7a5c"/>
+<text x="38" y="29" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="start">Priced mainly per user</text>
+<rect x="420" y="6" width="26" height="26" fill="#041e42"/>
+<text x="458" y="29" font-size="28" font-weight="700" fill="#041e42" text-anchor="start">Priced another way</text>
+<text x="0" y="84" font-size="28" font-weight="600" fill="#1f4e79" text-anchor="start" letter-spacing="1.2">SHARES ROSE IN 2025</text>
+<text x="1006.0" y="84" font-size="28" font-weight="600" fill="#1f4e79" text-anchor="start" letter-spacing="1.2">SHARES FELL IN 2025</text>
+<line x1="325.4" y1="102" x2="325.4" y2="680" stroke="#5b6672" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="333.4" y="674" font-size="24" font-weight="400" fill="#5b6672" text-anchor="start">S&amp;P 500 +16%</text>
+<text x="236" y="136.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="end">Palantir</text>
+<rect x="250" y="112" width="621.0" height="30" fill="#041e42"/>
+<text x="881.0" y="136.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">+135%</text>
+<text x="236" y="180.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="end">Cloudflare</text>
+<rect x="250" y="156" width="382.3" height="30" fill="#041e42"/>
+<text x="642.3" y="180.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">+83%</text>
+<text x="236" y="224.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="end">MongoDB</text>
+<rect x="250" y="200" width="369.4" height="30" fill="#041e42"/>
+<text x="629.4" y="224.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">+80%</text>
+<text x="236" y="268.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="end">Shopify</text>
+<rect x="250" y="244" width="236.4" height="30" fill="#041e42"/>
+<text x="496.4" y="268.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">+51%</text>
+<text x="236" y="312.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="end">Snowflake</text>
+<rect x="250" y="288" width="193.7" height="30" fill="#041e42"/>
+<text x="453.7" y="312.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">+42%</text>
+<text x="236" y="356.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="end">CrowdStrike</text>
+<rect x="250" y="332" width="170.2" height="30" fill="#041e42"/>
+<text x="430.2" y="356.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">+37%</text>
+<text x="236" y="400.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="end">Zscaler</text>
+<rect x="250" y="376" width="113.6" height="30" fill="#8a7a5c"/>
+<text x="373.6" y="400.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">+25%</text>
+<text x="236" y="444.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="end">Guidewire</text>
+<rect x="250" y="420" width="88.3" height="30" fill="#041e42"/>
+<text x="348.3" y="444.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">+19%</text>
+<text x="236" y="488.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="end">Rubrik</text>
+<rect x="250" y="464" width="78.2" height="30" fill="#041e42"/>
+<text x="338.2" y="488.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">+17%</text>
+<text x="236" y="532.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="end">Oracle</text>
+<rect x="250" y="508" width="78.2" height="30" fill="#041e42"/>
+<text x="338.2" y="532.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">+17%</text>
+<text x="236" y="576.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="end">Veeva</text>
+<rect x="250" y="552" width="28.5" height="30" fill="#8a7a5c"/>
+<text x="288.5" y="576.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">+6%</text>
+<text x="236" y="620.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="end">Palo Alto Networks</text>
+<rect x="250" y="596" width="5.5" height="30" fill="#041e42"/>
+<text x="265.5" y="620.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">+1%</text>
+<line x1="250" y1="104" x2="250" y2="630" stroke="#5b6672" stroke-width="2"/>
+<text x="1182.0" y="136.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="end">HubSpot</text>
+<rect x="1196.0" y="112" width="195.0" height="30" fill="#8a7a5c"/>
+<text x="1401.0" y="136.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">−42%</text>
+<text x="1182.0" y="180.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="end">Monday.com</text>
+<rect x="1196.0" y="156" width="171.6" height="30" fill="#8a7a5c"/>
+<text x="1377.6" y="180.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">−37%</text>
+<text x="1182.0" y="224.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="end">Bill.com</text>
+<rect x="1196.0" y="200" width="163.8" height="30" fill="#041e42"/>
+<text x="1369.8" y="224.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">−36%</text>
+<text x="1182.0" y="268.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="end">GitLab</text>
+<rect x="1196.0" y="244" width="153.6" height="30" fill="#8a7a5c"/>
+<text x="1359.6" y="268.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">−33%</text>
+<text x="1182.0" y="312.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="end">Atlassian</text>
+<rect x="1196.0" y="288" width="153.6" height="30" fill="#8a7a5c"/>
+<text x="1359.6" y="312.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">−33%</text>
+<text x="1182.0" y="356.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="end">Asana</text>
+<rect x="1196.0" y="332" width="149.0" height="30" fill="#8a7a5c"/>
+<text x="1355.0" y="356.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">−32%</text>
+<text x="1182.0" y="400.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="end">ServiceNow</text>
+<rect x="1196.0" y="376" width="127.4" height="30" fill="#8a7a5c"/>
+<text x="1333.4" y="400.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">−28%</text>
+<text x="1182.0" y="444.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="end">Klaviyo</text>
+<rect x="1196.0" y="420" width="98.0" height="30" fill="#041e42"/>
+<text x="1304.0" y="444.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">−21%</text>
+<text x="1182.0" y="488.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="end">Adobe</text>
+<rect x="1196.0" y="464" width="98.0" height="30" fill="#8a7a5c"/>
+<text x="1304.0" y="488.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">−21%</text>
+<text x="1182.0" y="532.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="end">Salesforce</text>
+<rect x="1196.0" y="508" width="95.7" height="30" fill="#8a7a5c"/>
+<text x="1301.7" y="532.0" font-size="26" font-weight="700" fill="#8a7a5c" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">−21%</text>
+<text x="1182.0" y="576.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="end">Datadog</text>
+<rect x="1196.0" y="552" width="22.1" height="30" fill="#041e42"/>
+<text x="1228.1" y="576.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">−5%</text>
+<text x="1182.0" y="620.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="end">Toast</text>
+<rect x="1196.0" y="596" width="12.0" height="30" fill="#041e42"/>
+<text x="1218.0" y="620.0" font-size="26" font-weight="400" fill="#041e42" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="8">−3%</text>
+<line x1="1196.0" y1="104" x2="1196.0" y2="630" stroke="#5b6672" stroke-width="2"/>
+</svg>

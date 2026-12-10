@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Total cost of capacity in the PJM grid auction by delivery year, 2021/22 to 2027/28, billions of dollars</title>
+<desc id="desc">Bars in billions of dollars: 9.3 for 2021/22, 3.9 for 2022/23, 2.2 for 2023/24, 2.2 for 2024/25, then, highlighted, 14.7 for 2025/26, 16.1 for 2026/27, and 16.4 for 2027/28. The clearing price rose from 28.92 dollars per megawatt-day for 2024/25 to 333.44 dollars for 2027/28.</desc>
+<rect width="1000" height="560" fill="#ffffff"/>
+<text x="0" y="40" font-size="26" font-weight="600" letter-spacing="1.2" fill="#1f4e79">PJM CAPACITY AUCTION, TOTAL COST, $ BILLIONS</text>
+<text x="0" y="76" font-size="24" font-weight="400" fill="#5b6672" text-anchor="start">By delivery year (June to May); clearing price per MW-day beneath</text>
+<rect x="40" y="284.3" width="100" height="175.7" fill="#041e42"/>
+<text x="90.0" y="272.3" font-size="30" font-weight="700" fill="#041e42" text-anchor="middle">9.3</text>
+<text x="90.0" y="498" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">2021/22</text>
+<text x="90.0" y="536" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">$140</text>
+<rect x="176" y="386.3" width="100" height="73.7" fill="#041e42"/>
+<text x="226.0" y="374.3" font-size="30" font-weight="700" fill="#041e42" text-anchor="middle">3.9</text>
+<text x="226.0" y="498" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">2022/23</text>
+<text x="226.0" y="536" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">$50</text>
+<rect x="312" y="418.4" width="100" height="41.6" fill="#041e42"/>
+<text x="362.0" y="406.4" font-size="30" font-weight="700" fill="#041e42" text-anchor="middle">2.2</text>
+<text x="362.0" y="498" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">2023/24</text>
+<text x="362.0" y="536" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">$34</text>
+<rect x="448" y="418.4" width="100" height="41.6" fill="#041e42"/>
+<text x="498.0" y="406.4" font-size="30" font-weight="700" fill="#041e42" text-anchor="middle">2.2</text>
+<text x="498.0" y="498" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">2024/25</text>
+<text x="498.0" y="536" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">$29</text>
+<rect x="584" y="182.3" width="100" height="277.7" fill="#8a7a5c"/>
+<text x="634.0" y="170.3" font-size="30" font-weight="700" fill="#8a7a5c" text-anchor="middle">14.7</text>
+<text x="634.0" y="498" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">2025/26</text>
+<text x="634.0" y="536" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="middle">$270</text>
+<rect x="720" y="155.9" width="100" height="304.1" fill="#8a7a5c"/>
+<text x="770.0" y="143.9" font-size="30" font-weight="700" fill="#8a7a5c" text-anchor="middle">16.1</text>
+<text x="770.0" y="498" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">2026/27</text>
+<text x="770.0" y="536" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="middle">$329</text>
+<rect x="856" y="150.2" width="100" height="309.8" fill="#8a7a5c"/>
+<text x="906.0" y="138.2" font-size="30" font-weight="700" fill="#8a7a5c" text-anchor="middle">16.4</text>
+<text x="906.0" y="498" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">2027/28</text>
+<text x="906.0" y="536" font-size="28" font-weight="700" fill="#8a7a5c" text-anchor="middle">$333</text>
+<line x1="20" y1="460.0" x2="990" y2="460.0" stroke="#9aa5b1" stroke-width="2"/>
+</svg>

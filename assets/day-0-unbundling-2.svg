@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1672" height="662" viewBox="0 0 1672 662" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Baldwin's second unbundling: ICT lowered the cost of moving ideas</title>
+<desc id="desc">A table of three costs across three eras. Before steam, all three costs were high. In the first unbundling, the cost of moving goods fell. In the second unbundling, after about 1990, the cost of moving ideas also fell, highlighted, while the cost of moving people stayed high; stages of production moved across borders.</desc>
+<rect width="1672" height="662" fill="#ffffff"/>
+<text x="624.0" y="50.0" font-size="34" font-weight="700" fill="#041e42" text-anchor="middle" letter-spacing="1">BEFORE STEAM</text>
+<text x="624.0" y="94.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >before about 1820</text>
+<rect x="424" y="140" width="400" height="96" fill="#cdd9e6"/>
+<text x="624.0" y="202.0" font-size="38" font-weight="700" fill="#041e42" text-anchor="middle" letter-spacing="1.5">HIGH</text>
+<rect x="424" y="264" width="400" height="96" fill="#cdd9e6"/>
+<text x="624.0" y="326.0" font-size="38" font-weight="700" fill="#041e42" text-anchor="middle" letter-spacing="1.5">HIGH</text>
+<rect x="424" y="388" width="400" height="96" fill="#cdd9e6"/>
+<text x="624.0" y="450.0" font-size="38" font-weight="700" fill="#041e42" text-anchor="middle" letter-spacing="1.5">HIGH</text>
+<line x1="424" y1="508" x2="824" y2="508" stroke="#5b6672" stroke-width="2"/>
+<text x="624.0" y="560.0" font-size="32" font-weight="400" fill="#041e42" text-anchor="middle" >Production and</text>
+<text x="624.0" y="600.0" font-size="32" font-weight="400" fill="#041e42" text-anchor="middle" >consumption together</text>
+<text x="1048.0" y="50.0" font-size="34" font-weight="700" fill="#041e42" text-anchor="middle" letter-spacing="1">FIRST UNBUNDLING</text>
+<text x="1048.0" y="94.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >steam, about 1820 to 1990</text>
+<rect x="848" y="140" width="400" height="96" fill="#8a7a5c"/>
+<text x="1048.0" y="202.0" font-size="38" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1.5">LOWER</text>
+<rect x="848" y="264" width="400" height="96" fill="#cdd9e6"/>
+<text x="1048.0" y="326.0" font-size="38" font-weight="700" fill="#041e42" text-anchor="middle" letter-spacing="1.5">HIGH</text>
+<rect x="848" y="388" width="400" height="96" fill="#cdd9e6"/>
+<text x="1048.0" y="450.0" font-size="38" font-weight="700" fill="#041e42" text-anchor="middle" letter-spacing="1.5">HIGH</text>
+<line x1="848" y1="508" x2="1248" y2="508" stroke="#5b6672" stroke-width="2"/>
+<text x="1048.0" y="560.0" font-size="32" font-weight="400" fill="#041e42" text-anchor="middle" >Production moves away</text>
+<text x="1048.0" y="600.0" font-size="32" font-weight="400" fill="#041e42" text-anchor="middle" >from consumption</text>
+<text x="1472.0" y="50.0" font-size="34" font-weight="700" fill="#041e42" text-anchor="middle" letter-spacing="1">SECOND UNBUNDLING</text>
+<text x="1472.0" y="94.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >ICT, after about 1990</text>
+<rect x="1272" y="140" width="400" height="96" fill="#041e42"/>
+<text x="1472.0" y="202.0" font-size="38" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1.5">LOWER</text>
+<rect x="1272" y="264" width="400" height="96" fill="#8a7a5c"/>
+<text x="1472.0" y="326.0" font-size="38" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1.5">LOWER</text>
+<rect x="1272" y="388" width="400" height="96" fill="#cdd9e6"/>
+<text x="1472.0" y="450.0" font-size="38" font-weight="700" fill="#041e42" text-anchor="middle" letter-spacing="1.5">HIGH</text>
+<line x1="1272" y1="508" x2="1672" y2="508" stroke="#5b6672" stroke-width="2"/>
+<text x="1472.0" y="560.0" font-size="32" font-weight="600" fill="#041e42" text-anchor="middle" >Stages of production</text>
+<text x="1472.0" y="600.0" font-size="32" font-weight="600" fill="#041e42" text-anchor="middle" >move across borders</text>
+<text x="0.0" y="184.0" font-size="36" font-weight="700" fill="#041e42" text-anchor="start" letter-spacing="1.2">MOVING GOODS</text>
+<text x="0.0" y="222.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="start" >trade costs</text>
+<text x="0.0" y="308.0" font-size="36" font-weight="700" fill="#041e42" text-anchor="start" letter-spacing="1.2">MOVING IDEAS</text>
+<text x="0.0" y="346.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="start" >communication costs</text>
+<text x="0.0" y="432.0" font-size="36" font-weight="700" fill="#041e42" text-anchor="start" letter-spacing="1.2">MOVING PEOPLE</text>
+<text x="0.0" y="470.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="start" >face-to-face costs</text>
+<text x="0.0" y="560.0" font-size="36" font-weight="700" fill="#041e42" text-anchor="start" letter-spacing="1.2">WHAT SEPARATES</text>
+</svg>

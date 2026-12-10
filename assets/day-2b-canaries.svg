@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Change in employment of workers ages 22 to 25, November 2022 to June 2026, by AI exposure of their occupation</title>
+<desc id="desc">Two bars from zero. Occupations in the three least-exposed fifths: up about 10 percent. Occupations in the two most-exposed fifths, highlighted: down about 11 percent.</desc>
+<rect width="1000" height="400" fill="#ffffff"/>
+<text x="0" y="40" font-size="26" font-weight="600" letter-spacing="1.2" fill="#1f4e79">WORKERS AGES 22–25, CHANGE IN EMPLOYMENT, %</text>
+<text x="0" y="76" font-size="26" font-weight="400" fill="#5b6672" text-anchor="start">November 2022 to June 2026, occupations grouped by AI exposure</text>
+<rect x="500.0" y="140" width="200.0" height="76" fill="#041e42"/>
+<text x="714.0" y="194" font-size="42" font-weight="700" fill="#041e42" text-anchor="start">+10%</text>
+<text x="482.0" y="188" font-size="30" font-weight="700" fill="#041e42" text-anchor="end">Three least-exposed fifths</text>
+<rect x="280.0" y="260" width="220.0" height="76" fill="#8a7a5c"/>
+<text x="266.0" y="314" font-size="42" font-weight="700" fill="#8a7a5c" text-anchor="end">−11%</text>
+<text x="518.0" y="308" font-size="30" font-weight="700" fill="#8a7a5c" text-anchor="start">Two most-exposed fifths</text>
+<line x1="500.0" y1="118" x2="500.0" y2="360" stroke="#5b6672" stroke-width="3"/>
+<text x="500.0" y="392" font-size="26" font-weight="400" fill="#5b6672" text-anchor="middle">0</text>
+</svg>

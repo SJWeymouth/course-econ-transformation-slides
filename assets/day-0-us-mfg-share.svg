@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="600" viewBox="0 0 1400 600" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Manufacturing jobs as a share of all US nonfarm jobs, 1950 to 2025</title>
+<desc id="desc">A line chart in percent, annual averages: 31 in 1950, 22 in 1979, 13 in 2000, 9 in 2010, and 8 in 2025, highlighted.</desc>
+<rect width="1400" height="600" fill="#ffffff"/>
+<text x="70.0" y="40.0" font-size="28" font-weight="600" fill="#1f4e79" text-anchor="start" letter-spacing="1.2">MANUFACTURING SHARE OF US JOBS, PERCENT</text>
+<line x1="70" y1="530.0" x2="1250" y2="530.0" stroke="#cdd9e6" stroke-width="2"/>
+<text x="56.0" y="541.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="end" >0</text>
+<line x1="70" y1="404.3" x2="1250" y2="404.3" stroke="#cdd9e6" stroke-width="2"/>
+<text x="56.0" y="415.3" font-size="30" font-weight="400" fill="#5b6672" text-anchor="end" >10</text>
+<line x1="70" y1="278.6" x2="1250" y2="278.6" stroke="#cdd9e6" stroke-width="2"/>
+<text x="56.0" y="289.6" font-size="30" font-weight="400" fill="#5b6672" text-anchor="end" >20</text>
+<line x1="70" y1="152.9" x2="1250" y2="152.9" stroke="#cdd9e6" stroke-width="2"/>
+<text x="56.0" y="163.9" font-size="30" font-weight="400" fill="#5b6672" text-anchor="end" >30</text>
+<line x1="70" y1="530" x2="1250" y2="530" stroke="#5b6672" stroke-width="2"/>
+<line x1="70.0" y1="530" x2="70.0" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="70.0" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >1950</text>
+<line x1="227.3" y1="530" x2="227.3" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="227.3" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >1960</text>
+<line x1="384.7" y1="530" x2="384.7" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="384.7" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >1970</text>
+<line x1="542.0" y1="530" x2="542.0" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="542.0" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >1980</text>
+<line x1="699.3" y1="530" x2="699.3" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="699.3" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >1990</text>
+<line x1="856.7" y1="530" x2="856.7" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="856.7" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >2000</text>
+<line x1="1014.0" y1="530" x2="1014.0" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="1014.0" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >2010</text>
+<line x1="1171.3" y1="530" x2="1171.3" y2="540" stroke="#5b6672" stroke-width="2"/>
+<text x="1171.3" y="574.0" font-size="30" font-weight="400" fill="#5b6672" text-anchor="middle" >2020</text>
+<polyline points="70.0,141.5 85.7,135.3 101.5,136.5 117.2,126.5 132.9,145.3 148.7,145.3 164.4,150.3 180.1,155.4 195.9,171.7 211.6,169.2 227.3,173.0 243.1,181.8 258.8,180.5 274.5,184.3 290.3,188.1 306.0,186.8 321.7,183.0 337.5,189.3 353.2,193.1 368.9,199.4 384.7,214.5 400.4,227.0 416.1,229.5 431.9,225.8 447.6,233.3 463.3,254.7 479.1,252.2 494.8,253.4 510.5,255.9 526.3,258.5 542.0,269.8 557.7,273.5 573.5,286.1 589.2,292.4 604.9,291.1 620.7,299.9 636.4,308.7 652.1,313.8 667.9,316.3 683.6,321.3 699.3,326.3 715.1,332.6 730.8,336.4 746.5,340.2 762.3,342.7 778.0,345.2 793.7,349.0 809.5,351.5 825.2,355.3 840.9,361.5 856.7,365.3 872.4,374.1 888.1,382.9 903.9,390.5 919.6,393.0 935.3,396.7 951.1,399.3 966.8,403.0 982.5,406.8 998.3,416.9 1014.0,419.4 1029.7,418.1 1045.5,418.1 1061.2,419.4 1076.9,419.4 1092.7,420.6 1108.4,423.1 1124.1,423.1 1139.9,423.1 1155.6,423.1 1171.3,423.1 1187.1,424.4 1202.8,424.4 1218.5,425.7 1234.3,428.2 1250.0,429.4" fill="none" stroke="#041e42" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70.0" cy="141.5" r="9" fill="#041e42"/>
+<text x="84.0" y="123.5" font-size="30" font-weight="400" fill="#5b6672" text-anchor="start" >31</text>
+<circle cx="526.3" cy="258.5" r="9" fill="#041e42"/>
+<text x="540.3" y="240.5" font-size="30" font-weight="400" fill="#5b6672" text-anchor="start" >22</text>
+<circle cx="856.7" cy="365.3" r="9" fill="#041e42"/>
+<text x="870.7" y="347.3" font-size="30" font-weight="400" fill="#5b6672" text-anchor="start" >13</text>
+<circle cx="1014.0" cy="419.4" r="9" fill="#041e42"/>
+<text x="1028.0" y="401.4" font-size="30" font-weight="400" fill="#5b6672" text-anchor="start" >9</text>
+<circle cx="1250.0" cy="429.4" r="11" fill="#8a7a5c"/>
+<text x="1272.0" y="440.4" font-size="34" font-weight="700" fill="#8a7a5c" text-anchor="start" >8</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="612" viewBox="0 0 1560 612" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">The five claims from the activity and what the evidence supports</title>
+<desc id="desc">Five numbered claims. Claims 1 and 2, that generative AI could affect many tasks in exposed occupations and that young workers have had weaker employment in more exposed occupations, are marked supported. Claim 3, that AI is one plausible explanation, is marked plausible. Claims 4 and 5, that firms are cutting entry-level hiring because they adopt AI and that AI is the main cause of the broader decline, are marked not shown.</desc>
+<rect width="1560" height="612" fill="#ffffff"/>
+<circle cx="34" cy="66.0" r="28" fill="#041e42" stroke="#041e42" stroke-width="3"/>
+<text x="34" y="77.0" font-size="32" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="92" y="77.0" font-size="34" font-weight="400" fill="#041e42" text-anchor="start">Generative AI could affect many tasks performed in exposed occupations.</text>
+<text x="1550" y="77.0" font-size="32" font-weight="700" fill="#041e42" text-anchor="end">Supported</text>
+<line x1="92" y1="112.0" x2="1560" y2="112.0" stroke="#e3e8ee" stroke-width="2"/>
+<circle cx="34" cy="189.0" r="28" fill="#041e42" stroke="#041e42" stroke-width="3"/>
+<text x="34" y="200.0" font-size="32" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="92" y="177.0" font-size="34" font-weight="400" fill="#041e42" text-anchor="start">Young workers have had weaker employment in occupations with greater AI</text>
+<text x="92" y="223.0" font-size="34" font-weight="400" fill="#041e42" text-anchor="start">exposure.</text>
+<text x="1550" y="200.0" font-size="32" font-weight="700" fill="#041e42" text-anchor="end">Supported</text>
+<line x1="92" y1="258.0" x2="1560" y2="258.0" stroke="#e3e8ee" stroke-width="2"/>
+<circle cx="34" cy="312.0" r="28" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<text x="34" y="323.0" font-size="32" font-weight="700" fill="#041e42" text-anchor="middle">3</text>
+<text x="92" y="323.0" font-size="34" font-weight="400" fill="#041e42" text-anchor="start">AI is one plausible explanation for this employment pattern.</text>
+<text x="1550" y="323.0" font-size="32" font-weight="400" fill="#041e42" text-anchor="end">Plausible</text>
+<line x1="0" y1="364" x2="1560" y2="364" stroke="#8a7a5c" stroke-width="4"/>
+<circle cx="34" cy="435.0" r="28" fill="#ffffff" stroke="#9aa5b1" stroke-width="3"/>
+<text x="34" y="446.0" font-size="32" font-weight="700" fill="#5b6672" text-anchor="middle">4</text>
+<text x="92" y="423.0" font-size="34" font-weight="400" fill="#5b6672" text-anchor="start">The evidence shows that firms are reducing entry-level hiring because</text>
+<text x="92" y="469.0" font-size="34" font-weight="400" fill="#5b6672" text-anchor="start">they are adopting AI.</text>
+<text x="1550" y="446.0" font-size="32" font-weight="400" fill="#5b6672" text-anchor="end">Not shown</text>
+<line x1="92" y1="504.0" x2="1560" y2="504.0" stroke="#e3e8ee" stroke-width="2"/>
+<circle cx="34" cy="558.0" r="28" fill="#ffffff" stroke="#9aa5b1" stroke-width="3"/>
+<text x="34" y="569.0" font-size="32" font-weight="700" fill="#5b6672" text-anchor="middle">5</text>
+<text x="92" y="569.0" font-size="34" font-weight="400" fill="#5b6672" text-anchor="start">AI is the main cause of the broader decline in entry-level employment.</text>
+<text x="1550" y="569.0" font-size="32" font-weight="400" fill="#5b6672" text-anchor="end">Not shown</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="820" viewBox="0 0 900 820" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">The categories of the EU AI Act</title>
+<desc id="desc">A stack of four tiers, narrowest at the top. Top: prohibited uses, Article 5. Second: high risk, Articles 6 to 49. Third: transparency duties, Article 50. Bottom: minimal risk, no added requirements.</desc>
+<rect width="900" height="820" fill="#ffffff"/>
+<polygon points="300.0,10 600.0,10 671.2,200 228.8,200" fill="#041e42"/>
+<text x="450.0" y="102.0" font-size="50" font-weight="700" fill="#ffffff" text-anchor="middle">Prohibited</text>
+<text x="450.0" y="154.0" font-size="36" font-weight="400" fill="#ffffff" text-anchor="middle">Article 5</text>
+<polygon points="225.0,210 675.0,210 746.2,400 153.8,400" fill="#1f4e79"/>
+<text x="450.0" y="302.0" font-size="50" font-weight="700" fill="#ffffff" text-anchor="middle">High risk</text>
+<text x="450.0" y="354.0" font-size="36" font-weight="400" fill="#ffffff" text-anchor="middle">Articles 6–49</text>
+<polygon points="150.0,410 750.0,410 821.2,600 78.8,600" fill="#365f91"/>
+<text x="450.0" y="502.0" font-size="50" font-weight="700" fill="#ffffff" text-anchor="middle">Transparency</text>
+<text x="450.0" y="554.0" font-size="36" font-weight="400" fill="#ffffff" text-anchor="middle">Article 50</text>
+<polygon points="75.0,610 825.0,610 896.2,800 3.8,800" fill="#cdd9e6"/>
+<text x="450.0" y="702.0" font-size="50" font-weight="700" fill="#041e42" text-anchor="middle">Minimal risk</text>
+<text x="450.0" y="754.0" font-size="36" font-weight="400" fill="#041e42" text-anchor="middle">No added rules</text>
+</svg>

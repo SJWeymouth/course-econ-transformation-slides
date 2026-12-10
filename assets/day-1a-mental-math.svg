@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1512" height="470" viewBox="0 0 1512 470" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">How Claude added 36 and 59, and how it described the addition</title>
+<desc id="desc">Two rows. What the model did: 36 plus 59 feeds two parallel paths, a rough estimate of the sum and the exact last digit, 5, which combine into 95. What the model said it did: 36 plus 59 goes through the school method of adding the ones, carrying the 1, and adding the tens, to reach 95.</desc>
+<rect width="1512" height="470" fill="#ffffff"/>
+<text x="0" y="40" font-size="26" font-weight="600" letter-spacing="1.2" fill="#1f4e79">WHAT THE MODEL DID</text>
+<rect x="0" y="122" width="200" height="76" rx="10" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<text x="100.0" y="172.6" font-size="36" font-weight="700" fill="#041e42" text-anchor="middle">36 + 59</text>
+<rect x="430" y="70" width="620" height="72" rx="10" fill="#f3f6fa" stroke="#1f4e79" stroke-width="3"/>
+<text x="740.0" y="117.2" font-size="32" font-weight="600" fill="#1f4e79" text-anchor="middle">A rough estimate of the sum</text>
+<rect x="430" y="178" width="620" height="72" rx="10" fill="#f3f6fa" stroke="#1f4e79" stroke-width="3"/>
+<text x="740.0" y="225.2" font-size="32" font-weight="600" fill="#1f4e79" text-anchor="middle">The exact last digit: 5</text>
+<line x1="212.0" y1="148.0" x2="403.3" y2="110.9" stroke="#5b6672" stroke-width="3.5"/>
+<polygon points="418.0,108.0 405.3,121.2 401.3,100.6" fill="#5b6672"/>
+<line x1="212.0" y1="172.0" x2="403.3" y2="209.1" stroke="#5b6672" stroke-width="3.5"/>
+<polygon points="418.0,212.0 401.3,219.4 405.3,198.8" fill="#5b6672"/>
+<line x1="1062.0" y1="108.0" x2="1253.3" y2="145.1" stroke="#5b6672" stroke-width="3.5"/>
+<polygon points="1268.0,148.0 1251.3,155.4 1255.3,134.8" fill="#5b6672"/>
+<line x1="1062.0" y1="212.0" x2="1253.3" y2="174.9" stroke="#5b6672" stroke-width="3.5"/>
+<polygon points="1268.0,172.0 1255.3,185.2 1251.3,164.6" fill="#5b6672"/>
+<rect x="1280" y="122" width="140" height="76" rx="10" fill="#041e42" stroke="#041e42" stroke-width="3"/>
+<text x="1350.0" y="172.6" font-size="36" font-weight="700" fill="#ffffff" text-anchor="middle">95</text>
+<line x1="0" y1="290" x2="1512" y2="290" stroke="#e3e8ee" stroke-width="2"/>
+<text x="0" y="338" font-size="26" font-weight="600" letter-spacing="1.2" fill="#8a7a5c">WHAT THE MODEL SAID IT DID</text>
+<rect x="0" y="372" width="200" height="76" rx="10" fill="#ffffff" stroke="#041e42" stroke-width="3"/>
+<text x="100.0" y="422.6" font-size="36" font-weight="700" fill="#041e42" text-anchor="middle">36 + 59</text>
+<rect x="430" y="374" width="620" height="72" rx="10" fill="#f8f5ee" stroke="#8a7a5c" stroke-width="3"/>
+<text x="740.0" y="420.5" font-size="30" font-weight="600" fill="#8a7a5c" text-anchor="middle">Add the ones, carry the 1, add the tens</text>
+<line x1="212.0" y1="410.0" x2="403.0" y2="410.0" stroke="#5b6672" stroke-width="3.5"/>
+<polygon points="418.0,410.0 403.0,420.5 403.0,399.5" fill="#5b6672"/>
+<line x1="1062.0" y1="410.0" x2="1253.0" y2="410.0" stroke="#5b6672" stroke-width="3.5"/>
+<polygon points="1268.0,410.0 1253.0,420.5 1253.0,399.5" fill="#5b6672"/>
+<rect x="1280" y="372" width="140" height="76" rx="10" fill="#041e42" stroke="#041e42" stroke-width="3"/>
+<text x="1350.0" y="422.6" font-size="36" font-weight="700" fill="#ffffff" text-anchor="middle">95</text>
+</svg>

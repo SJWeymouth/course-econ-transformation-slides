@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="600" viewBox="0 0 1400 600" role="img" aria-labelledby="title desc" font-family="'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="title">Power requested by large new customers waiting to connect to the Texas grid, gigawatts</title>
+<desc id="desc">Columns of the power requested by large new customers, mostly data centers, waiting to connect to the ERCOT grid in Texas: about 63 gigawatts in December 2024, 130 in April 2025, and over 230 in January 2026. A horizontal line marks record peak demand, the most power Texas has ever used at one time, 91.1 gigawatts.</desc>
+<rect width="1400" height="600" fill="#ffffff"/>
+<text x="0" y="40" font-size="26" font-weight="600" letter-spacing="1.2" fill="#1f4e79">POWER REQUESTED BY LARGE NEW CUSTOMERS WAITING TO CONNECT, GIGAWATTS</text>
+<line x1="90" y1="530.0" x2="1380" y2="530.0" stroke="#9aa5b1" stroke-width="2"/>
+<text x="76" y="539.0" font-size="26" font-weight="400" fill="#5b6672" text-anchor="end">0</text>
+<line x1="90" y1="446.0" x2="1380" y2="446.0" stroke="#e8ecf0" stroke-width="1"/>
+<text x="76" y="455.0" font-size="26" font-weight="400" fill="#5b6672" text-anchor="end">50</text>
+<line x1="90" y1="362.0" x2="1380" y2="362.0" stroke="#e8ecf0" stroke-width="1"/>
+<text x="76" y="371.0" font-size="26" font-weight="400" fill="#5b6672" text-anchor="end">100</text>
+<line x1="90" y1="278.0" x2="1380" y2="278.0" stroke="#e8ecf0" stroke-width="1"/>
+<text x="76" y="287.0" font-size="26" font-weight="400" fill="#5b6672" text-anchor="end">150</text>
+<line x1="90" y1="194.0" x2="1380" y2="194.0" stroke="#e8ecf0" stroke-width="1"/>
+<text x="76" y="203.0" font-size="26" font-weight="400" fill="#5b6672" text-anchor="end">200</text>
+<line x1="90" y1="110.0" x2="1380" y2="110.0" stroke="#e8ecf0" stroke-width="1"/>
+<text x="76" y="119.0" font-size="26" font-weight="400" fill="#5b6672" text-anchor="end">250</text>
+<path d="M150,530.0 V430.2 Q150,424.2 156,424.2 H314 Q320,424.2 320,430.2 V530.0 Z" fill="#041e42"/>
+<text x="235.0" y="470.2" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle">63</text>
+<text x="235.0" y="570" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">Dec 2024</text>
+<path d="M400,530.0 V317.6 Q400,311.6 406,311.6 H564 Q570,311.6 570,317.6 V530.0 Z" fill="#041e42"/>
+<text x="485.0" y="357.6" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle">130</text>
+<text x="485.0" y="570" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">Apr 2025</text>
+<path d="M650,530.0 V149.6 Q650,143.6 656,143.6 H814 Q820,143.6 820,149.6 V530.0 Z" fill="#041e42"/>
+<text x="735.0" y="189.6" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle">Over 230</text>
+<text x="735.0" y="570" font-size="28" font-weight="400" fill="#5b6672" text-anchor="middle">Jan 2026</text>
+<line x1="90" y1="377.0" x2="1380" y2="377.0" stroke="#8a7a5c" stroke-width="4"/>
+<text x="880" y="289.0" font-size="28" font-weight="700" fill="#041e42" text-anchor="start">Record peak demand: 91.1 GW</text>
+<text x="880" y="325.0" font-size="28" font-weight="400" fill="#041e42" text-anchor="start">The most power Texas has ever</text>
+<text x="880" y="361.0" font-size="28" font-weight="400" fill="#041e42" text-anchor="start">used at one time, July 22, 2026</text>
+</svg>
